@@ -1,0 +1,149 @@
+{
+  "checked": 1797694944919,
+  "highlight": "https://x.com/eladgil/status/2133665154470683001",
+  "items": [
+    {
+      "person": "Elad Gil",
+      "org": "Color Health",
+      "role": "联合创始人、科技投资人",
+      "roleSource": "https://blog.eladgil.com/about",
+      "published": "2026-12-17",
+      "format": "长文",
+      "channel": "X Articles",
+      "topic": "AI 与产品分发",
+      "angle": "商业与产品",
+      "unit": "词",
+      "length": 2851,
+      "title": "当 AI 替用户做选择，谁还能拿到订单？",
+      "summary": "Gil 预测，搜索、攻略网站和电商将争抢同一笔订单。用户把挑选交给 AI 后，产品除了让人喜欢，还得让助手看得懂、用得顺。",
+      "question": "为什么模型进步很快，你的生意却可能先感到竞争变了？",
+      "labels": [
+        "模型会了，企业还没用起来",
+        "从一个助手到一组分工",
+        "搜索、内容和交易开始抢同一笔生意",
+        "AI 会偏爱什么样的产品？"
+      ],
+      "points": [
+        "Gil 认为这里有两段时差。模型能做一件事，到多数人知道它能做，需要时间。从知道到放心地交给它做，又要更久。他用工厂通电打比方，接上电之后，还得按新的动力来源重新布置生产线。",
+        "他预计，科技公司会先让多个 AI 分工。拿客服退款来理解，一个助手核对订单，一个查退换政策，另一个准备退款。谁能查看用户资料，谁有权把钱退回去，出错找谁，都会影响企业是否真的敢用。这是把他的判断放进具体业务的例子。",
+        "过去规划旅行，你可能在搜索引擎找攻略，去内容平台看评价，再到旅游平台下单。假如你只需对助手说一次预算和偏好，这几个平台都可能争着替你完成全程。Gil 预计，未来两三年，原本分属不同行业的产品会开始正面竞争。",
+        "Gil 提出三种选择标准。人觉得顺手、对人有用且方便 AI 操作、专门为 AI 之间协作而设计。以订酒店为例，两家价格相同，一家能直接确认儿童早餐和退订条件，另一家得打电话问。助手可能更容易把第一家放进方案。这个例子说明一种可能性，能否带来更多订单还要实测。"
+      ],
+      "takeaway": "用自己的产品做一次对照。先问助手「推荐一个同类产品」，再补上真实客户最在意的预算、用途和限制。记录它提没提你、推荐理由对不对、能否走到试用或下单前一步。三种结果对应三件不同的事，客户能不能找到你、能不能看出你的优势、能不能顺利使用。",
+      "note": "原作《AI 10X acceleration in 2027》发表于 12 月 17 日（美国太平洋时间）。刘老板（赛博版）于北京时间 12 月 18 日发布中文创译《2027：AI 迎来十倍加速》。两版按同一篇收录。作者提醒多项预测可能落空，“十倍”没有统一的测量指标。客服和酒店是编辑举例。",
+      "url": "https://x.com/eladgil/status/2133665154470683001",
+      "verdict": "选读片段",
+      "reading": "先看中文创译里的「终极大合流」和「AI 品味」。想判断这种变化走到了哪一步，再看 a16z 的产品推荐实测和 Menlo 的企业支出调查。",
+      "links": [
+        {
+          "label": "中文创译 · 刘老板（赛博版）",
+          "url": "https://x.com/boss_leo_liu/status/2133818585202253833"
+        },
+        {
+          "label": "对照实测 · AI 怎么选 Canva 和 Adobe",
+          "url": "https://a16z.com/welcome-to-the-b2a-economy-how-agents-buy/"
+        },
+        {
+          "label": "对照研究 · 企业到底给哪些 AI 付了钱",
+          "url": "https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/"
+        },
+        {
+          "label": "英文公开阅读页 · Tech Twitter",
+          "url": "https://www.techtwitter.com/articles/ai-10x-acceleration-in-2027-2133665154470683001"
+        },
+        {
+          "label": "中文公开阅读页 · 2027：AI 迎来十倍加速",
+          "url": "https://zetaknow.com/post/x-2133818585202253833"
+        }
+      ]
+    },
+    {
+      "person": "Justine Moore",
+      "org": "a16z",
+      "role": "AI 投资合伙人",
+      "roleSource": "https://a16z.com/author/justine-moore/",
+      "published": "2026-11-23",
+      "format": "长文",
+      "channel": "Andreessen Horowitz",
+      "topic": "AI 购物实测",
+      "angle": "商业与产品",
+      "unit": "词",
+      "length": 2273,
+      "title": "选设计工具，AI 什么情况下会从 Canva 改荐 Adobe？",
+      "summary": "Justine 和 Olivia Moore 发现，笼统地问设计工具怎么选，AI 更常推荐 Canva。明确要求专业成品，41 次回答全选 Adobe。她们建议，先找出哪类具体需求能让自己的产品胜出。",
+      "question": "当顾客把比较和购买都交给 AI，产品在哪一步可能丢掉一笔生意？",
+      "labels": [
+        "没进候选名单，优势就没人看见",
+        "一句用途能改变推荐结果",
+        "能不能直接把活干完，也影响选择",
+        "推荐之后，还有一道结账门槛"
+      ],
+      "points": [
+        "作者与研究团队用 1,270 条提问测试四款 AI 助手，共完成 11,307 次任务。能查看搜索过程的 Muse 通常先查自家商品库。即使再上网找，平均也只看三个商品页。它未必看过所有竞争对手。",
+        "在 Canva 和 Adobe 的对比中，未提具体要求的 82 次回答里，78% 选了 Canva，剩下的没有明确二选一。换成印刷设计、专业修图等要求，41 次全选 Adobe。一个能说清楚的特长，可能比泛泛介绍功能更有用。",
+        "有一次，研究者让 Dots 根据商品照片做十张广告图。它查到 Midjourney 通常禁止自动生成，转去找另一款工具 Ideogram。后者写清了如何让其他软件调用它，助手可以顺着说明继续完成任务。",
+        "在允许游客结账的商店测试里，助手有 81% 的尝试走到了结账表单末尾。遇到必须登录的商店，每次都中途停下，有时会换一家。走到最后一页和真正付了款之间，还差消费者确认等步骤。"
+      ],
+      "takeaway": "假设你做会议记录工具，分别让几款助手推荐「好用的记录工具」和「能把中英混合会议整理成带负责人的待办清单的工具」。看自家产品有没有入选、推荐理由对不对，再请助手实际试用。这样能分清应该先补产品介绍、改功能，还是简化试用步骤。",
+      "note": "本文由 a16z 投资合伙人 Justine Moore 与 Olivia Moore 合著。测试由 The Prompting Company 于 2026 年 10 月 22 日至 11 月 8 日执行。各小项样本量不同，数字反映当时的测试表现，不能据此推算市场份额或成交率。",
+      "url": "https://a16z.com/welcome-to-the-b2a-economy-how-agents-buy/",
+      "verdict": "建议看原文",
+      "reading": "做产品定位先看第一节，再打开配套研究中的 Canva vs Adobe 表格。它把预算、团队共用模板、专业交付分别测试，能看出哪一种要求最能改变推荐。",
+      "links": [
+        {
+          "label": "配套研究与逐项测试结果",
+          "url": "https://promptingcompany.com/research/how-personal-agents-choose"
+        },
+        {
+          "label": "合著者 Olivia Moore 的身份",
+          "url": "https://a16z.com/author/olivia-moore/"
+        },
+        {
+          "label": "两位作者的系列首篇",
+          "url": "https://a16z.com/welcome-to-the-b2a-economy/"
+        }
+      ]
+    },
+    {
+      "person": "Tim Tully",
+      "org": "Menlo Ventures",
+      "role": "合伙人、报告共同作者",
+      "roleSource": "https://menlovc.com/team/tim-tully/",
+      "published": "2026-11-03",
+      "format": "长文",
+      "channel": "Menlo Ventures",
+      "topic": "企业 AI 支出",
+      "angle": "行业趋势",
+      "unit": "词",
+      "length": 3350,
+      "title": "企业花在 AI 上的钱，为什么集中在少数场景？",
+      "summary": "受访企业的 AI 支出平均达到上年的 4.7 倍，中位数只有 2.2 倍。Menlo 发现客服支出比营销增长快，认为原因之一是客服更容易验证工作结果。",
+      "question": "AI 越来越能干，怎么判断哪些部门真的愿意为它追加预算？",
+      "labels": [
+        "少数买家拉高了平均数",
+        "两类工具占了四分之三的应用支出",
+        "客服有个优势，问题是否解决能查清楚"
+      ],
+      "points": [
+        "Menlo 团队分析了近 400 名美国企业决策者的问卷。受访企业的 AI 支出平均达到上年的 4.7 倍。把企业按支出增长倍数排队，排在中间的那家是 2.2 倍。少数买家把平均数拉高了，拿它预测普通客户能花多少钱，容易高估。",
+        "按 Menlo 的估算，企业购买 AI 应用的钱，约 76% 花在写代码和企业聊天助手上。作者认为，这两类工具更容易拿到完成工作所需的资料，也容易检查结果。例如，AI 改完一个功能，团队可以立刻运行测试，发现哪些地方出了错。",
+        "报告估算，AI 客户服务的支出达到上年的 4.3 倍，营销是 1.8 倍。作者举了 Sierra 和 Decagon 的例子。它们派人梳理客服规则、接通业务系统，让 AI 能按步骤处理工单。客服能查工单是否解决，一条营销文案究竟带来了几笔成交，通常更难说清。"
+      ],
+      "takeaway": "如果要做电商售后助手，可以先试一件事，让它按规则处理退货。它能查到订单吗？知道哪些情况要交给人吗？办完后能确认退款到账吗？再算每笔成功退款省了多少人工，把返工也算进去。这个数字更适合拿去谈续费。",
+      "note": "Tim Tully 与 Joff Redfern、Deedy Das、Derek Xiao 合著。调查在 2026 年 9 月进行。市场规模由问卷、公开披露和第三方资料推算，按当时的支出速度折成年额。Menlo 投资了部分受评公司。支出增长本身无法证明客户赚到了钱。",
+      "url": "https://menlovc.com/perspective/2026-the-state-of-enterprise-ai/",
+      "links": [
+        {
+          "label": "报告第 6 页　哪些企业在追加预算",
+          "url": "https://menlovc.com/wp-content/uploads/2026/11/menlo_ventures_enterprise_ai_report-2026-110326.pdf#page=6"
+        },
+        {
+          "label": "报告第 11 至 13 页　哪些任务更容易落地",
+          "url": "https://menlovc.com/wp-content/uploads/2026/11/menlo_ventures_enterprise_ai_report-2026-110326.pdf#page=11"
+        }
+      ],
+      "verdict": "选读片段",
+      "reading": "先看报告第 6 页对比平均数和中位数的图，再看第 11 至 13 页的客服案例。如果你在挑创业方向，后面这几页能帮你判断一个具体流程值不值得做。"
+    }
+  ]
+}
