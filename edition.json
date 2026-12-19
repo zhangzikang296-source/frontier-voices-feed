@@ -1,1 +1,934 @@
-{"checked":1797552466177,"highlight":"https://www.youtube.com/watch?v=GZ5yON9Bhpk","items":[{"person":"Dario Amodei","org":"Anthropic","role":"联合创始人兼 CEO","roleSource":"https://www.anthropic.com/company/leadership","published":"2026-12-17","format":"访谈","channel":"Cleo Abram · HUGE* Conversations","topic":"模型研究","angle":"技术进展","unit":"分钟","length":60,"title":"AI 一天提出上万条生物猜想，谁来验证？","summary":"Amodei 披露，Claude 代理从公开基因组中生成数万条候选发现，筛出数百条交给实验室验证；Anthropic 称已有四条获初步支持，但尚不能算经同行评审的科学发现。","question":"当提出科学假设变得很便宜，真正限制发现速度的环节会变成什么？","points":["团队让数千个 Claude 代理分工读取公开基因组和蛋白质数据。有的寻找异常序列，有的查文献、复现分析和挑错，最后再由公司科学家决定哪些线索值得整理成可检验的猜想。","公开案例包括可能以八个碱基为一组读取的遗传密码、鲨鱼此前遗漏的嗅觉受体，以及潜在的天然基因编辑器。官方技术报告称四条猜想已有初步实验支持，其余仍待验证。","Amodei 在访谈中称，被实际检验的候选里约有 75%–80% 得到支持。这个比例来自公司自述，样本选择和失败案例尚未充分公开，不能直接外推到全部数万条候选。","Anthropic 提供最高一亿美元资助，让外部实验室做湿实验并公开结果。这说明模型可以把提出假设的成本压低，但设备、样本、实验设计和独立复核仍决定最终发现速度。"],"takeaway":"做研究型 AI 产品时，可以把流程拆成候选生成、证据检索、反方挑错、人工筛选和线下验证。不要用“生成了多少想法”衡量价值，而要跟踪有多少经独立验证、每条验证花多少钱。","note":"访谈录于 12 月 10 日、17 日发布。候选数量、75%–80% 支持率和四条初步结果来自 Anthropic；官方明确称其为未经实验确认的 conjectures，尚非同行评审结论。","url":"https://www.youtube.com/watch?v=GZ5yON9Bhpk","links":[{"label":"20:55　Genome gazing 方法与案例","url":"https://www.youtube.com/watch?v=GZ5yON9Bhpk&t=1255s"},{"label":"Anthropic 官方项目说明","url":"https://www.anthropic.com/conjectures"},{"label":"Claude Conjectures 公开目录","url":"https://conjectures.claude.com/"},{"label":"官方技术报告","url":"https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf"},{"label":"WIRED 的外部质疑","url":"https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"}],"labels":["代理先负责广撒网","机器给线索，人要做实验","通过率是公司口径","发现变多，验证成为产能"],"verdict":"建议看原文","reading":"建议看 20:55–29:49。这里有基因组扫描方法、鲨鱼嗅觉受体等实例，也能听出“候选发现”和“已证实发现”的区别。"},{"person":"Clément Delangue","org":"Hugging Face","role":"联合创始人兼 CEO","roleSource":"https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition","published":"2026-12-16","format":"访谈","channel":"Big Technology Podcast","topic":"安全治理","angle":"行业趋势","unit":"分钟","length":44,"title":"开放模型更便宜，安全责任该由谁承担？","summary":"Delangue 认为，开放模型能降低定制成本并分散能力，但也承认坏人会获得同样工具。主持人以攻击快、修补慢反驳；双方没有证明开放最终让防守方还是攻击方占优。","question":"当模型可以下载和改造，开放带来的竞争收益能否覆盖安全代价？","points":["Delangue 说，企业可把较小的开放模型部署在内部并针对单项任务定制，减少对少数闭源供应商的依赖。节目提到的使用份额来自 OpenRouter，不能代表整个企业市场。","他举 Hugging Face 遇到网络攻击的案例，称受限的闭源服务没有满足需求，团队改用本地开放模型协助防御。这个案例说明可控部署有价值，却没有比较同等条件下两类方案的效果。","主持人指出漏洞公开后约两天就可能被利用，而企业平均修补需要更久。即使攻守双方拥有同样模型，组织响应速度也不同。Delangue 主张加强执法，但没有给出风险的量化对照。","他称 NVIDIA 收购 Hugging Face 的交易仍在推进，并认为 NVIDIA 支持开放生态，既出于理念也因为更多开发者会购买算力。这种利益关系值得计入判断，不能把开放立场只当公共政策主张。"],"takeaway":"采购模型时，可以把问题拆成四项：能否本地部署、定制后总成本、出事后谁能撤回或修补、供应商更换难度。开放或封闭都不是答案，关键是把控制权与响应责任写进方案。","note":"依据 44 分钟完整播客及公开章节整理。Hugging Face 的防御案例、交易进度与开放模型成本优势为受访者陈述；攻击和修补时间由主持人提出，节目未给完整研究口径。","url":"https://podcasts.apple.com/au/podcast/the-case-for-open-source-ai-with-clem-delangue/id1522960417?i=1000807869123","links":[{"label":"17:48　开放模型与网络攻击争论","url":"https://www.audioscrape.com/podcast/big-technology-podcast/episode/the-case-for-open-source-ai-with-clem-delangue-38180"},{"label":"Hugging Face 官方身份说明","url":"https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition"}],"labels":["开放模型把选择权交给客户","一次防御案例不能证明普遍优势","攻击与修补并不天然对称","芯片公司的开放立场也有商业动机"],"verdict":"选读片段","reading":"建议听 17:48–33:57。主持人集中追问攻击者与防守者是否对称，以及封闭实验室延迟发布是否真的降低风险，争议最完整。"},{"person":"Mira Murati","org":"Thinking Machines Lab","role":"联合创始人兼 CEO","roleSource":"https://thinkingmachines.ai/news/nvidia-partnership/","published":"2026-12-16","format":"访谈","channel":"WIRED","topic":"商业趋势","angle":"商业与产品","unit":"词","length":2304,"title":"开放模型少赚一点，凭什么成为长期生意？","summary":"Murati 认为，开放权重会牺牲部分短期收入，却能让客户拥有和定制自己的智能。她把自主代理定义为“可委托而非无人管”，但如何靠治理机制兑现长期承诺仍未讲清。","question":"一家开放模型公司怎样既让客户掌握模型，又建立可持续收入？","points":["Murati 担心少数公司训练同一种超级模型，会把相同盲点扩散给所有客户。她主张发布可定制的开放权重，让企业和研究者保留选择权，但也承认模型一旦发布就无法收回。","她认为自主代理和人机协作并不矛盾。产品不必要求人检查每一步，而应让人决定目标、授权范围和关键判断。她称现在只靠提示框交流，仍不足以承载这种持续委托。","谈到公司分歧和融资时，她说研究、产品和收入方式必须汇合，让公司因客户取得结果而赚钱。她也把发布开放权重视为放弃部分短期收益，换取长期生态和控制权。","她用“持续做到说过的事”回答如何建立信任，却没有提出董事会约束、外部审计或不可逆承诺。采访因此给出愿景和取舍，但没有证明公司规模扩大后仍能保持开放。"],"takeaway":"评估开放模型创业项目时，不只看模型是否免费。还要看客户能否真正迁移权重和数据、定制后由谁维护、收入来自训练工具还是托管服务，以及公司改变政策时客户能否退出。","note":"WIRED 文字访谈正文约 2304 词，经过编辑。模型能力、开放路线和长期动机为 Murati 自述；Inkling 表现、融资估值与收入数字未在本文中给出独立审计。","url":"https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/","links":[{"label":"Thinking Machines 的产品与研究路线","url":"https://thinkingmachines.ai/blog/the-future-worth-building-is-human/"},{"label":"Thinking Machines 与 NVIDIA 合作说明","url":"https://thinkingmachines.ai/news/nvidia-partnership/"}],"labels":["开放是一种分发策略","自主不等于把人移出流程","商业模式要奖励客户成功","信任承诺仍缺制度保证"],"verdict":"选读片段","reading":"搜索“autonomy”和“converge our business”。前者解释她怎样设计人机委托，后者最直接地讲产品、研究与赚钱方式如何对齐。"},{"person":"王鹤","org":"银河通用","role":"创始人兼首席技术官","roleSource":"https://www.laohu8.com/m/post/640261173973040","published":"2026-12-15","format":"访谈","channel":"甲子光年","topic":"机器人","angle":"技术进展","unit":"字","length":4300,"title":"能换个身体跳舞，为什么还不能随时换工种？","summary":"王鹤认为，机器人换个身体还能跳舞，说明它能更快适应硬件。进入工厂还要过两道关。做完一次要多久？连续干活时，能不能一直保持这个速度和准确度？","question":"一台会跳舞的机器人，离真正能上流水线还有多远？","points":["人倒水时，脑子里有目标，手指还得一边握杯子一边根据重量调节力量。王鹤把这两种能力分开讨论。知道要倒水，不保证杯子不会滑落。","不同机器人关节和重量不同。团队尝试让机器先动几下，测出真实身体和电脑模拟的差距，再调整已有动作。它能减少重复调试，但只说明已有动作更容易迁移。","到了工厂，客户关心的是每隔几秒完成一件、连续做多少次不出错。他预计一般任务可以逐步少做专项训练，汽车、电池等高要求场景仍需要单独打磨。"],"takeaway":"下次看机器人演示，可以找三组对照。同一个动作换台机器能不能做？同一台机器换个任务会不会做？新任务连续做一千次，人工要接手几次？这三项分别影响研发、部署和运营成本。","note":"12 月 9 日媒体群访，12 月 15 日由甲子光年发布整理稿，篇幅按问答正文估算。有关产品能力与进度为受访者陈述。","url":"https://www.laohu8.com/m/post/640261173973040","links":[],"labels":["知道目标，不等于手能跟上","能跳同一支舞，靠的是重新校准","工厂要的是稳定产出"],"verdict":"选读片段","reading":"选读第二节「从 1000 台到 10 万台，谁来调机器人？」。想知道谁负责现场实施、服务成本会不会随销量一起上涨，重点看这一节。"},{"person":"Simon Willison","org":"Django","role":"联合创建者、独立开发者","roleSource":"https://simonwillison.net/about/","published":"2026-12-13","format":"长文","channel":"个人博客","topic":"模型研究","angle":"技术进展","unit":"词","length":1200,"title":"拆开 30 秒 AI 动画，他找到了一套物理模拟","summary":"Willison 拆开一支 AI 动画，发现眼泪靠模拟水流生成，硬币则由程序绘制。这说明 AI 能组合多种工具。另一个失败样片也说明，静态效果好并不能保证动作自然。","question":"AI 交来一段视频，它是直接画出了每一帧，还是造了一套能让画面运动的工具？","points":["Willison 没有停在看成片。他请模型把做视频时使用的文件也交出来，发现里面既有几张静态图片，也有一套专门控制动画的程序。","片中的眼泪用计算水流的方式表现，飘落的纸币和旋转的硬币则按程序设定的位置和角度运动。像拍电影一样，画背景、控制演员动作和做特效可以分给不同工具。","这种组合也会失败。他在另一个鹦鹉案例里看到，静止的一帧很逼真，播放后脸和身体的动作却接不上。检查文件后才发现，模型只搭出了镜头能看到的一部分。"],"takeaway":"如果你要用 AI 做可反复修改的产品演示，不妨多验收一步。让它把一段动画从 10 秒改到 15 秒，只改一个元素，再看其余部分能否保留。能否低成本修改，会影响这段素材值多少钱。","note":"作者展示了自己的项目文件。篇幅为剔除代码块后的正文约数。少数实例不能代表所有视频任务的稳定性。","url":"https://simonwillison.net/2026/Dec/13/astra-is-a-beast/","links":[],"labels":["先看它到底交付了什么","眼泪和硬币用了两种办法","第一帧漂亮，播放后却露馅"],"verdict":"建议看原文","reading":"原文值得直接看。对比短片和鹦鹉的动态画面，比读文字更容易判断目前哪些效果能直接拿来用。"},{"person":"Dario Amodei","org":"Anthropic","role":"联合创始人兼 CEO","roleSource":"https://www.anthropic.com/company/leadership","published":"2026-12-13","format":"访谈","channel":"CBS · 60 Minutes","topic":"安全治理","angle":"行业趋势","unit":"分钟","length":81,"title":"当模型开始设计下一代，谁能看懂整个过程？","summary":"Amodei 最担心的时间差是，上一代 AI 已经在帮忙造下一代，人还没搞清楚上一代为什么会犯错。他也解释了为什么明知有风险，自己仍希望 AI 加速医学研究。","question":"研发越来越快，为什么连研发公司自己也可能开始担心？","points":["他把训练模型比作养植物。研究人员能决定提供哪些材料、怎样奖励好表现，却很难像看一张施工图那样，指出每种行为是由哪一行规则决定的。","一代模型能帮助做实验、检查结果、设计下一代。这本来可以节省时间。但如果连续好几代的关键决定都由前一代协助完成，人类可能连早期错误在哪里被放大都不知道。","他也谈到父亲和疾病，解释自己为什么仍然希望科学研究加速。主持人追问公司能否主动选择放慢脚步，他承认有选择。这让讨论落到了谁有权决定、在什么条件下继续。"],"takeaway":"看新模型发布时，除了“它又能做什么”，还值得看发布方有没有公开失败案例、谁能独立复查、发现问题后能否暂停使用。这比单独听某个风险概率更容易持续跟踪。","note":"使用 CBS 的 81 分钟加长版。另附电视版文字稿供快速检索，两版时长不同。多代模型失控是风险推演。","url":"https://www.youtube.com/watch?v=drOg1MMECHI","links":[{"label":"CBS 官方加长访谈","url":"https://www.cbsnews.com/video/extended-interview-anthropic-ceo-dario-amodei/"},{"label":"电视版文字稿","url":"https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/"}],"labels":["为什么做出模型的人也很难解释它","连续几代加速，会累积什么问题","明知有风险，谁能决定停下来"],"verdict":"建议看原文","reading":"想理解创始人如何权衡安全与竞争，值得看加长版。主持人追问公司有没有权力放慢研发，能听出他怎样回应自身责任。"},{"person":"Greg Brockman","org":"OpenAI","role":"联合创始人兼总裁","roleSource":"https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer/","published":"2026-12-09","format":"访谈","channel":"Fortune","topic":"安全治理","angle":"行业趋势","unit":"分钟","length":30,"title":"AI 越来越强，人还能看懂它的决定吗？","summary":"Greg 认为，AI 助手可以持续替人找漏掉的退款，但只看它给出的推理，已经越来越难判断它做得对不对。用户需要能核对结果、在关键一步叫停的办法。","question":"AI 能在后台独立做事以后，用户怎么知道它真的按自己的想法办了？","points":["助手的价值在持续跟进。他举 Dots 用户的例子，有人从旧邮件中找到了漏掉的退款，也有人发现了报税错误。这些例子的共同点是，用户不需要事先知道自己漏掉了哪一笔钱。","他主张人必须保留决定权。即使模型按目标办事，一旦能力远超人的理解范围，人也可能很难做出有意义的选择。","他承认，通过模型展示的推理发现问题，效果正随能力提升而减弱。OpenAI 正在寻找其他监督方法。他没有宣称这个问题已有可靠解法。","网络防御需要跟上模型的进步。他谈到旧系统积累的安全问题，以及 OpenAI 计划在 2027 年上半年完成的加密升级。","商业化方面，他披露 ChatGPT 每周约有 12 亿独立用户，广告收入按当时速度年化约 20 亿美元。他认为 2027 年最可能上市，没给出确定日期。"],"takeaway":"如果你让助手追一笔退款，最有价值的凭据是原始订单、商家回复和到账记录。产品可以先让它自动找线索，涉及付款和对外承诺时由人确认，再把最后的凭证留给用户。","note":"12 月 8 日旧金山现场对谈，9 日发布视频。案例和经营数字来自受访者自述，年化收入按当时速度推算。章节按 Fortune 视频说明定位。","url":"https://www.youtube.com/watch?v=HFaKk0fdeX8","links":[{"label":"07:54　人的决定权","url":"https://www.youtube.com/watch?v=HFaKk0fdeX8&t=474s"},{"label":"17:15　监督为何变难","url":"https://www.youtube.com/watch?v=HFaKk0fdeX8&t=1035s"},{"label":"22:15　广告和订阅如何赚钱","url":"https://www.youtube.com/watch?v=HFaKk0fdeX8&t=1335s"},{"label":"Apple 播客 · 约 30 分钟","url":"https://podcasts.apple.com/us/podcast/openai-eyes-2027-ipo-with-1-2-billion-weekly-unique/id1836231455?i=1000806572508"},{"label":"主持人回顾与数据口径","url":"https://www.fortune.com/2026/12/11/reid-hoffman-greg-brockman-openai-ipo-cybersecurity/"},{"label":"Greg 与 Sam 的联署长文","url":"https://openai.com/index/people-must-remain-in-control-of-the-future/"},{"label":"Dots 用户案例","url":"https://fortune.com/2026/12/08/openai-greg-brockman-meta-muse-free-dots-more-powerful-model-brainstorm-ai/"}],"labels":["助手的价值在于主动发现遗漏","能力上限由谁决定","推理写得清楚，还能相信吗","旧系统也要补课","哪些商业数字已经有了"],"verdict":"选读片段","reading":"做助手产品，先看 17:15。他承认只读 AI 写的推理，越来越难发现问题。关心 OpenAI 的收入来源，跳到 22:15–26:02，重点听他怎样看待广告和订阅。"},{"person":"Daniela Amodei","org":"Anthropic","role":"联合创始人兼总裁","roleSource":"https://www.anthropic.com/company/leadership","published":"2026-12-09","format":"访谈","channel":"Nicholas Thompson","topic":"商业趋势","angle":"商业与产品","unit":"分钟","length":56,"title":"九成代码由 AI 写，为什么公司还在招工程师？","summary":"Daniela 称，Claude 写了公司约九成的代码，团队仍在招聘工程师。写代码变快了，理解客户、设计系统和检查结果依然占用人的时间。这个比例不能直接换算成可裁掉的岗位。","question":"当一个职业最显眼的产出大部分都能交给 AI，这个职位还剩下什么？","points":["她举了自己公司的例子。过去工程师需要亲手输入大量代码，现在更多时间用来决定系统该怎么组织、哪些部分不能出错，以及怎样把不同部分接起来。","她还特别提到检查代码和直接与客户交谈。客户抱怨“太慢”，原因可能是页面真的慢，也可能是流程太绕。判断究竟该解决哪一个问题，仍需要理解现场。","她说团队仍在招聘工程师。公司可以用同样的人做更多事，也可以缩减某些环节的人力。光知道机器写了多少代码，推不出公司最终需要多少人。"],"takeaway":"评估一个创业团队能不能更小，可以按任务列出需求判断、制作、验收、售后各用多少时间。即使制作几乎免费，如果验收与返工变多，一个人能服务的客户数仍然有限。","note":"九成是受访者对本公司的描述，没有统一公开统计口径。客户抱怨速度是帮助理解的举例。","url":"https://www.youtube.com/watch?v=jqqFdn_EB6E","links":[{"label":"18:01　工程师的工作怎么变了","url":"https://www.youtube.com/watch?v=jqqFdn_EB6E&t=1081"},{"label":"完整播客","url":"https://podcasts.apple.com/ca/podcast/daniela-amodei-on-encryption-fears-jacob-coxons-warning/id1783154139?i=1000806536042"}],"labels":["写代码的时间去了哪里","客户说慢，真正的问题在哪里","九成代码不等于九成岗位"],"verdict":"选读片段","reading":"从 18:01 开始看。她具体拆解工程师留下的工作，适合用来判断一个小团队究竟还缺什么人。"},{"person":"Demis Hassabis","org":"Google DeepMind","role":"联合创始人、董事长","roleSource":"https://blog.google/company-news/inside-google/message-ceo/next-chapter-ai-momentum/","published":"2026-12-08","format":"访谈","channel":"MIT","topic":"模型研究","angle":"行业趋势","unit":"分钟","length":48,"title":"当 AI 越来越会解题，科学家还要做什么？","summary":"Hassabis 认为，AI 能加快求解，但提出一个别人没问过的好问题、判断答案在现实里是否成立，仍是人的优势。独立验证可能成为高校和小团队的机会。","question":"如果公司花得起更多钱、拥有更强的 AI，大学和小团队还能在哪些地方领先？","points":["他把科学工作拆成几个环节。先选问题、提出可能的解释，然后才是找答案、在真实实验里验证。AI 能加快中间环节，前后两头仍有大量判断要做。","以蛋白质为例，预测出它的形状能给研究人员提供新线索。要变成一种真正有效的药，还得验证它在复杂的现实环境中是否发挥作用。前一项突破不能单独证明后一项成功。","他担心商业产品推出得太快，社会来不及准备。高校可以独立设计测试，找出已有考试没考到的问题，并研究模型为什么会给出某种答案。"],"takeaway":"对产品经理最有用的是换一个提问顺序。先决定用户在什么场景里遇到什么损失，再设计一个能验证结果的真实测试。能让 AI 快速交付功能之后，选对问题和判断成败会更重要。","note":"12 月 3 日 MIT 现场，12 月 8 日上传。依据校方报道与节目章节，大学该如何分工是受访者的建议。","url":"https://www.youtube.com/watch?v=G7MF3xXwti8","links":[{"label":"15:21　产品推出的速度","url":"https://www.youtube.com/watch?v=G7MF3xXwti8&t=921"},{"label":"22:21　大学如何独立检验","url":"https://www.youtube.com/watch?v=G7MF3xXwti8&t=1341"},{"label":"25:44　从蛋白质到药物","url":"https://www.youtube.com/watch?v=G7MF3xXwti8&t=1544"},{"label":"MIT 现场报道","url":"https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207"}],"labels":["选题比解题更难","从看懂结构到真正有效","谁来设计厂商之外的考试"],"verdict":"选读片段","reading":"从 22:21 开始，到 25:44 后的药物案例。适合思考模型公司之外的团队还能掌握什么独特能力。"},{"person":"Jack Clark","org":"Anthropic","role":"联合创始人、公共利益负责人","roleSource":"https://www.anthropic.com/company/leadership","published":"2026-12-07","format":"长文","channel":"Import AI","topic":"智能体","angle":"商业与产品","unit":"词","length":2100,"title":"一个 AI 自己做产品，能找到真用户吗？","summary":"一个 AI 根据下载量调整计划，七周内发布了 38 个小模型，累计下载超过 25 万次。Clark 追问它能不能独立维持运营。光看下载量，还不知道收入能否覆盖成本。","question":"如果你只给 AI 一个目标，允许它反复尝试，它能不能自己找到有人需要的产品？","points":["研究者给名叫 Horizon 的 AI 一个空白的模型分享账号、一笔计算资源和明确目标。它要靠发布确实有用的小工具，吸引真实下载。人类决定了目标和资源上限，没有替它选定具体产品。","它会回来查看下载情况，把更多时间用在受欢迎的模型上。按研究者的统计，七周内发布了 38 个模型，累计下载超过 25 万次，还有外部项目实际采用了其中一些模型。","Clark 更关心下一步，这套做法能否独立维持运营。实验仍靠人提供算力和外部模型服务。下载量是一种需求信号，却没有告诉我们用户肯付多少钱，收入能不能抵掉成本。"],"takeaway":"如果让 AI 帮你做一个小产品，先给它一项能观察到的目标和明确预算。看了下载量，再跟踪七天后有没有人回来、有没有人真实付费。三种结果会把下一轮改进引向完全不同的方向。","note":"原文是 Jack Clark 的署名周刊，以上聚焦其中的 Horizon 研究。数字由他转述实验团队的报告。","url":"https://importai.substack.com/p/import-ai-484-semi-autonomous-ai","links":[],"labels":["人先定目标，AI 自己找产品","用户反馈怎样改变了它的选择","有使用量，离自负盈亏还差多远"],"verdict":"选读片段","reading":"在原文搜索 Horizon。重点读它每天查看下载数据后如何安排工作，其他几篇研究简报可以先跳过。"},{"person":"闫俊杰","org":"MiniMax","role":"联合创始人兼 CEO","roleSource":"https://www.minimax.io/news/dare-to-dream","published":"2026-12-07","format":"演讲","channel":"MiniMax 伙伴日","topic":"算力芯片","angle":"技术进展","unit":"词","length":3000,"title":"同样一批芯片，为什么要花更多时间让 AI 练习？","summary":"闫俊杰称，M4 的基础训练结束后，团队又花了两个月让 AI 做任务、看反馈、再改进。他们计划把这一步占用的算力从 20% 提至 50%。","question":"已经用大量资料训练过的 AI，为什么还需要花几个月反复做题？","points":["可以把两步想成读教材和做练习。读教材让模型见过广泛的知识。做练习时，模型要自己尝试完成任务，再根据成败调整下一次做法。后一步在演讲里叫强化学习。","每道题花的时间不同。如果全班都要等最后一位交卷，很多设备就会闲着。团队把耗时任务送去更快的设备，把短任务交给其他设备，减少互相等待。","他披露，这套练习系统当时约占总算力的 20%，下一版计划提升到 50%。他给 M4 打的 50 分属于内部评价，反映他认为还有改进空间。"],"takeaway":"比较两款 AI 时，可以用同一组真实任务，算完成一次合格交付要花多少钱、等多久。便宜的模型如果需要重做四次，实际成本可能超过一次就完成的模型。","note":"按官网公开演讲全文整理，篇幅按英文正文估算。资源比例来自公司披露，50% 是后续计划，不能当成已完成的投入。","url":"https://www.minimax.io/news/dare-to-dream","links":[],"labels":["从读教材到自己做练习","为什么快设备要先做难题","下一代准备把资源花在哪"],"verdict":"摘要足够","reading":"如果只想知道 MiniMax 下一步押注什么，摘要已经覆盖。原文后半段主要展开设备调度和训练细节，做技术选型时再看。"},{"person":"Elon Musk","org":"Tesla","role":"联合创始人兼 CEO","roleSource":"https://www.tesla.com/elon-musk","published":"2026-12-06","format":"访谈","channel":"The Tim Pool Show","topic":"机器人","angle":"商业与产品","unit":"分钟","length":94,"title":"一个人靠租无人车，能开一家车队吗？","summary":"马斯克设想，一个人租下多辆无人车，把接单和行驶交给 AI，就能从司机变成车队经营者。他解释了怎么省下购车款，却没算车辆闲置和人工接管后还能赚多少。","question":"如果 AI 和机器人能把活都干了，普通人靠什么参与一门生意？","points":["他用网约车司机举例。今天一个人开一辆车，收入与他能开多少小时直接相关。假如汽车能自己接单、行驶，一个人就可能管理很多辆车，把精力用在安排车辆和服务客户上。","主持人紧接着问，普通人哪有钱先买一支车队？马斯克的回答是租。收入高于租赁成本时，不必先承担全部购车款。这个回答解决了一部分启动资金问题，车辆闲置的风险仍在。","他进一步设想，软件助手处理办公室的工作，机器人承接现实中的劳动。如果两者持续变便宜，许多商品和服务的成本会下降。他对未来五到十年很乐观，但没有解释新增收益最终如何分配。"],"takeaway":"拿一辆车算一笔账。每天实际收款，扣掉租金、充电、维修、保险和空驶成本，还剩多少？再看一个人能处理几辆车的异常。把车换成 AI 员工，同样要算每个付费订单需要多少人工返工。","note":"这是马斯克的创业设想和时间判断。访谈没有提供真实车队利润表，也没有证明任何人都能靠租车盈利。时间点按公开视频标注。","url":"https://www.youtube.com/watch?v=JtqP8AufO64","links":[{"label":"46:04　个人怎样经营车队","url":"https://www.youtube.com/watch?v=JtqP8AufO64&t=2764"},{"label":"47:01　没有购车资金怎么办","url":"https://www.youtube.com/watch?v=JtqP8AufO64&t=2821"},{"label":"1:20:20　自动化与生活成本","url":"https://www.youtube.com/watch?v=JtqP8AufO64&t=4820"},{"label":"公开文字转录","url":"https://singjupost.com/elon-musk-interview-with-tim-pool-on-ai-singularity-transcript/"}],"labels":["收入不再只靠自己的工时","用租金换掉前期购车款","谁能分到自动化的收益"],"verdict":"选读片段","reading":"看 46:04–47:13。主持人追问普通人哪来的本金，马斯克提出租车。只用这一分钟，就能看清他的商业设想依赖什么条件。"},{"person":"Sam Altman","org":"OpenAI","role":"联合创始人兼 CEO","roleSource":"https://a16z.com/podcast/openai-ceo-on-where-ai-takes-us-next/","published":"2026-12-06","format":"访谈","channel":"a16z","topic":"智能体","angle":"行业趋势","unit":"分钟","length":46,"title":"一万个 AI 同时试方案，人类能跟上吗？","summary":"Altman 设想让大量 AI 同时试不同路线，一旦发现更好的方案就集中力量推进。决定研发能快多少的关键，可能转到人能否迅速判断哪个答案值得采用。","question":"当生成方案变得很便宜，真正限制产品进步的会是什么？","points":["他想象把一项研究交给很多 AI，每个都走不同路线。一旦发现某条路线更有希望，其他 AI 可以放弃自己的方案，集中力量继续推进，少了人争取署名或维护原有投入的顾虑。","这种方式成立有两个隐含条件。要能判断哪条路线更好，还得能把不同 AI 找到的东西拼在一起。遇到无法快速验证的研究，开更多工作也会产生更多待判断的结果。","他认为机器探索和社会适应之间会出现时间差。发明可以接连出现，但要把发明用到企业里，还得有人改变流程、分配责任并承担出错的代价。"],"takeaway":"如果试做十个版本只要一下午，最好先写清选哪个版本的依据。例如用同一批用户看他们能否完成第一次操作，再看一周后愿不愿回来。没定标准之前，多十份方案只会增加决策时间。","note":"依据 a16z 节目导读及公开访谈。大规模并行研究是受访者的设想，验证条件是对该设想的分析。","url":"https://www.youtube.com/watch?v=oXqDllZfe5g","links":[{"label":"05:13　人与模型的能力差距","url":"https://www.youtube.com/watch?v=oXqDllZfe5g&t=313"},{"label":"32:02　让大量 AI 一起找答案","url":"https://www.youtube.com/watch?v=oXqDllZfe5g&t=1922"},{"label":"a16z 原节目","url":"https://a16z.com/podcast/openai-ceo-on-where-ai-takes-us-next/"}],"labels":["一万个助手怎样分工","同时尝试的代价是更多待验证结果","机器加速，组织跟得上吗"],"verdict":"选读片段","reading":"从 32:02 看他如何设想多个 AI 协作。若想找现成的团队配置方法，这一段仍是推演。"},{"person":"Fei-Fei Li","org":"World Labs","role":"联合创始人、斯坦福大学教授","roleSource":"https://www.youtube.com/watch?v=S76poWRwgtE","published":"2026-12-01","format":"访谈","channel":"The Builders with Walter Isaacson","topic":"机器人","angle":"技术进展","unit":"分钟","length":38,"title":"李飞飞谈空间智能，机器看懂照片后还缺什么？","summary":"李飞飞认为，机器既要认出物体，也要预判行动会怎样改变环境。拿家装举例，挪完沙发，门还能不能开？在三维环境中提前试一遍，才看得出设计能否落地。","question":"机器已经能描述眼前的场景，为什么还需要理解三维空间？","points":["回顾 ImageNet，李飞飞举了收集不同环境下德国牧羊犬照片的例子。光抓到一大堆图片还不够，还得有人确认照片里到底是什么。她和学生选择先解决训练样本少、质量难保证的问题。","她用动物怎样移动来解释视觉的作用。动物靠观察决定下一步往哪走，移动之后又会看到不同的环境。让机器给一张静止照片贴上正确标签，只覆盖了这个过程里很小的一部分。","她希望世界模型能生成可以走进去、换角度观察和操作的三维环境。对机器人来说，这可能提供更多练习机会。能否把虚拟环境里学到的动作带到真实世界，仍需要实地检验。"],"takeaway":"以家居设计为例，先让用户试着换个角度、把沙发挪到门边，再看房间格局是否保持一致、门还能否打开。这比单看第一张效果图好不好看，更能判断工具能不能帮人做决定。","note":"节目于 2026 年 3 月 10 日录制，12 月 1 日发布。依据官方节目说明和公开访谈整理，反映录制时的观点，未据此推断产品最新进展。","url":"https://www.youtube.com/watch?v=S76poWRwgtE","links":[{"label":"中文访谈整理","url":"https://x10news.com/articles/feifei-li-isaacson-builders-spatial-intelligence-2026-12"}],"labels":["先教机器认出画面","看清场景是为了下一步行动","能否在虚拟世界里学会现实动作"],"verdict":"摘要足够","reading":"理解空间智能的基本用途，摘要已经够用。原访谈有更多创业经历和研究故事，内容录于 3 月，不适合判断最新产品进度。"},{"person":"Dario Amodei","org":"Anthropic","role":"联合创始人兼 CEO","roleSource":"https://www.anthropic.com/company/leadership","published":"2026-11-30","format":"长文","channel":"个人网站","topic":"安全治理","angle":"行业趋势","unit":"词","length":4700,"title":"新模型练好之后，为什么要等 14 天？","summary":"Amodei 提议，训练好更强的模型后，先等 14 天再让它参与提升下一代能力的工作。用户还没接触新产品，研发团队内部就可能已经开始下一轮加速。","question":"外界还没用上新模型时，为什么公司内部使用它也需要约束？","points":["一家 AI 公司最早能用上新模型的往往是自己的研究团队。如果它能直接加快下一轮研发，能力变化就可能在外部看到产品之前发生。只在公开上线时检查，容易错过更早的决定。","他的文章提议让独立评估者接触内部研发过程，并披露公司计划试行的 14 天等待期。范围限定在用新模型继续提升前沿能力，完成必要检查后，仍可让它帮助研究安全问题。","文中还提到，下一轮大规模训练被推迟至少六周，为改进安全工作争取时间。这个具体项目的延迟和上面的通用等待期是两项不同决定。"],"takeaway":"对一个自动办事的产品，也可以分阶段放权。先让它提出建议并记录人工修改，待关键错误降到可接受范围，再让它自动执行可撤销的小任务。重点是等待期里要检查什么，以及谁能叫停。","note":"这是作者的政策主张与公司自述。14 天属于试验性安排，文中没有证明这个时间长度足以解决所有风险。","url":"https://darioamodei.com/post/we-must-pace-the-frontier-part-2","links":[],"labels":["为什么公开发布前就要检查","14 天内具体暂停什么","另一次延期是怎么回事"],"verdict":"摘要足够","reading":"想了解主张，读到这里即可。需要设计公司内部审批规则时，再看文末等待期适用的工作范围和例外。"},{"person":"Aravind Srinivas","org":"Perplexity","role":"联合创始人兼 CEO","roleSource":"https://www.youtube.com/watch?v=9LLpcxC_-tw","published":"2026-11-21","format":"访谈","channel":"iConnections · TomorrowX Summit","topic":"商业趋势","angle":"商业与产品","unit":"分钟","length":35,"title":"同样的 AI 模型，Perplexity 凭什么向企业多收费？","summary":"Srinivas 想让企业换模型时，原有的对话、资料和自动化任务都能保留。省下重新配置的麻烦，是他敢给同款模型加价的理由。客户是否接受，访谈没有给出签约数据。","question":"企业愿意为模型之外的哪些服务付钱？","points":["Srinivas 讲到，研究机构 SemiAnalysis 的员工想留在 Slack 里，把任务像发消息一样交给 AI。结果回到同一段对话，哪里不满意就接着改，省去在聊天窗口和另一个应用之间来回切换。","他把金融、法律、企业战略与发展列为需求最强的三个方向。他想先拿下大企业里的一个团队，再逐步推广。销售人员从年初的 5 人增至约 20 至 30 人，但百万美元级合同仍要逐家通过安全审查。","他的设想是，客户在 Perplexity 内更换底层模型，过去的对话、公司资料和已设置的自动化任务都能保留。这样，哪怕模型厂商自己的应用给了折扣，企业也有理由按更高的单价向 Perplexity 付费。"],"takeaway":"如果你做的 AI 产品也能切换模型，可以请用户把一个常用任务搬到另一款工具，记下要重设哪些规则、花多少时间。再用这个具体成本，测试用户愿意为省下的工作付多少钱。","note":"依据主办方视频信息和公开逐字稿。客户案例及销售人数为 CEO 自述。加价是他描述的商业策略，访谈没有披露具体加价幅度、客户接受率或利润率。","url":"https://www.youtube.com/watch?v=9LLpcxC_-tw","links":[{"label":"26:52　同款模型差在哪里","url":"https://www.youtube.com/watch?v=9LLpcxC_-tw&t=1612s"},{"label":"29:59　怎样争取大客户","url":"https://www.youtube.com/watch?v=9LLpcxC_-tw&t=1799s"},{"label":"英文逐字稿","url":"https://ceointerviews.ai/interview/3390655/"}],"labels":["客户习惯在哪儿工作","从一个团队做到全公司","换模型时保留什么"],"verdict":"选读片段","reading":"看 26:52–32:02。主持人追问同款模型的体验差异，Srinivas 从客户在办公软件里怎么用，一直讲到自己的定价思路。"},{"person":"Satya Nadella","org":"Microsoft","role":"董事长兼 CEO","roleSource":"https://www.youtube.com/watch?v=MsZmV9wzEZ8","published":"2026-11-19","format":"访谈","channel":"纽约时报 DealBook Summit","topic":"智能体","angle":"商业与产品","unit":"分钟","length":31,"title":"AI 替人下单，平台和助手谁该付谁钱？","summary":"当 AI 替用户比价并下单，电商平台还能靠用户浏览商品时看到的广告赚钱吗？微软 CEO 纳德拉认为，掌握订单去向的助手会有新的议价权。平台可能要更多地靠点击或成交收费。","question":"当顾客不再逛商城，平台还能向商家卖什么？","points":["主持人用亚马逊和旅行网站举例。大平台可能觉得自己的商品无人能替代，要求助手付费才能进来。另一家网站却可能愿意给助手付钱，因为它带来了一位准备下单的顾客。","纳德拉把这次变化比作当年用户从门户网站转向搜索引擎。掌握入口的人一变，收钱方式也会变。如果亚马逊拒绝接待助手，愿意接单的竞争对手就可能拿走生意。","纳德拉还提到微软财务部门与纽约梅隆银行尝试让双方的智能体处理交易。他对细节有所保留，重点放在另外两个问题上。交易对方是否认可这种委托，出了错由谁担责？"],"takeaway":"如果你做购物助手，先选一类商品，和商家试谈按有效订单付费。要验证商家是否愿意续费，得扣掉退货和纠纷成本，再查这些订单里有多少是助手真正带来的新生意。","note":"视频为 11 月 19 日纽约时报活动频道发布的 31 分钟版。主持人的收费例子是假设，纳德拉谈的是商业模式可能的变化，未披露实际分成协议。","url":"https://www.youtube.com/watch?v=MsZmV9wzEZ8","links":[{"label":"带时间标记的英文逐字稿","url":"https://singjupost.com/transcript-satya-nadella-on-new-algorithm-dealbook-summit-2026/"},{"label":"官方播客版","url":"https://podcasts.apple.com/us/podcast/satya-nadella-on-the-new-algorithm/id1718472373?i=1000803773479"}],"labels":["同一笔订单可能有两种付费方向","能把订单交给别人，才有议价权","谁替客户作主，谁为错误负责"],"verdict":"选读片段","reading":"看逐字稿中讨论 AI 助手与商业未来的一节（24:40–27:21），主持人追问谁给谁付钱，纳德拉说明了平台拒绝合作可能失去什么。"},{"person":"Lisa Su","org":"AMD","role":"董事长兼 CEO","roleSource":"https://www.amd.com/en/corporate/leadership/lisa-su.html","published":"2026-11-18","format":"访谈","channel":"TomorrowX","topic":"算力芯片","angle":"商业与产品","unit":"分钟","length":24,"title":"芯片要提前几年准备，怎么判断今天该投多少？","summary":"苏姿丰认为，芯片产能要按三到五年提前准备，等客户订单明确就晚了。她还举例说明，AI 正让客户更容易试用另一家芯片，但从试用到大规模替换还有距离。","question":"如果谁也说不准几年后 AI 要用多少芯片，公司为什么今天就得做决定？","points":["从设计一颗芯片，到拿到足够的产能，再到客户真正能用，周期很长。等需求完全确定再开始，可能来不及供货。提前押得太多，设备和产能又可能闲置。","她认为不同任务需要不同的硬件组合。像给一家餐厅买厨房设备，切菜、烘焙和高峰期集中出餐要看不同指标。一个排行榜很难替所有客户回答哪种配置最划算。","她说有工程师借助 Claude，用一个周末就让一个模型在 AMD 硬件上跑了起来。这个例子说明试用替代方案的门槛可能下降，距离稳定服务大量用户仍有一步。"],"takeaway":"看一家企业说已换用新芯片时，先分清成功演示、小规模试用和长期批量使用。真正影响商业价值的是跑同一批任务时的总成本、出错率，以及出问题后谁能修好。","note":"基于公开访谈章节和转录。周末迁移是厂商举的个例，无法代表所有客户的迁移难度或长期成本。","url":"https://www.youtube.com/watch?v=MtFNcfB4JEU","links":[{"label":"05:39　投入要往前看几年","url":"https://www.youtube.com/watch?v=MtFNcfB4JEU&t=339"},{"label":"14:20　一个周末完成迁移尝试","url":"https://www.youtube.com/watch?v=MtFNcfB4JEU&t=860"},{"label":"16:28　不同任务怎样选芯片","url":"https://www.youtube.com/watch?v=MtFNcfB4JEU&t=988"}],"labels":["订单和建设周期错位","不同任务不能只看一个排名","一个周末跑通，离长期替换还多远"],"verdict":"选读片段","reading":"做竞争分析先看 14:20 的迁移案例，再看 16:28 的选型讨论。关键是分清试用门槛和真正的替换成本。"},{"person":"林达华","org":"商汤科技","role":"联合创始人兼首席科学家","roleSource":"https://www.xiaoyuzhoufm.com/episode/6afb4152a4a79edf137a54ad","published":"2026-11-17","format":"访谈","channel":"漫谈","topic":"模型研究","angle":"技术进展","unit":"分钟","length":154,"title":"为什么给 AI 更多数据，有时反而答得更差？","summary":"林达华发现，在部分空间判断任务中，增加训练材料后，准确性反而下降。机器即使能描述眼前物体，也需要从实际动作和反馈中学习空间关系。","question":"一个 AI 能把物体描述得很清楚，为什么还可能不知道该怎么移动它？","points":["节目 32:46 谈到一个反常现象。在部分空间判断任务中，继续加数据，并没有换来更高得分。这提醒人们先搞清楚新增材料补上了哪种能力。","想象你隔着电话教别人把沙发搬进电梯。知道沙发的名称和尺寸还不够，得看电梯门朝哪边开、哪里能转身、倾斜多少才过得去。这些关系在行动时一直变化。","他把注意力放到真实任务和练习环境上。机器要能试、能看到结果、能根据失败调整。节目后段还谈到，为非主流研究留一点资源，才有机会找到现有路线忽略的办法。"],"takeaway":"如果做一款看图给建议的产品，别只加更多标准样本。可以拿同一个物体，改变角度、遮挡和光线，观察它哪一步开始判断错误，再决定需要补哪种信息。","note":"按原节目章节与部分文字材料整理。搬沙发是解释用的例子，实验观察只适用于部分空间任务。","url":"https://www.xiaoyuzhoufm.com/episode/6afb4152a4a79edf137a54ad","links":[],"labels":["多给资料为什么可能没用","搬沙发和认出沙发的区别","让机器从行动中学习"],"verdict":"选读片段","reading":"听 32:46–41:35，能理解为什么更多数据未必有用。关心研究下一步要解决什么，可以跳到 2:05:05。"},{"person":"Jensen Huang","org":"NVIDIA","role":"创始人兼 CEO","roleSource":"https://www.youtube.com/watch?v=sH5qyeHSdVs","published":"2026-10-21","format":"访谈","channel":"Yahoo Finance","topic":"算力芯片","angle":"行业趋势","unit":"分钟","length":30,"title":"AI 算力供不应求，为什么卖算力的公司还会缺钱？","summary":"黄仁勋说，设备发货就得有人付款，数据中心却可能几个月后才能向客户收费。他看好两种办法，一是让设备更早开工，二是让银行认可旧设备的转售价值。","question":"如果新一代芯片很快上市，银行凭什么愿意拿旧设备做抵押？","points":["黄仁勋估计，设备到达数据中心后，接线、开机和调试可能还要四到六个月。英伟达想让供应商在出厂前多做一部分组装，缩短客户付钱后等着开工的时间。","他预计，只要软件持续更新，英伟达的 Blackwell 芯片可能有七八年的使用价值。即使原来的客户换了新设备，其他客户仍可能愿意租用旧设备，这让银行有理由考虑接受它作抵押。","主持人追问，哪怕客户需求旺盛，借款到期和收入到账的时间错开怎么办？黄仁勋再次强调设备可以转卖。这能解释银行为什么愿意放贷，仍没回答运营商靠什么按期还款。"],"takeaway":"判断一家算力租赁公司的生意能否持续，先对齐设备付款、客户开始付费和还本付息三个日期，再看如果大客户退租，其他客户愿意出多少钱接手。","note":"依据 Yahoo Finance 柏林访谈及第三方逐字稿。芯片寿命是黄仁勋的估计。英伟达销售这些设备，节目方在视频简介中称，英伟达为部分融资项目提供转售价值担保。","url":"https://www.youtube.com/watch?v=sH5qyeHSdVs","links":[{"label":"融资追问 11:29","url":"https://www.youtube.com/watch?v=sH5qyeHSdVs&t=689s"},{"label":"08:09　设备能用几年","url":"https://www.youtube.com/watch?v=sH5qyeHSdVs&t=489s"},{"label":"英文逐字稿","url":"https://ceointerviews.ai/interview/3104570/"}],"labels":["设备到货，收入还得等","同一批芯片，还能租给谁？","订单多，钱就能按时到账吗？"],"verdict":"选读片段","reading":"看 11:29 至 13:13，主持人追问还款压力，黄仁勋和投资人分别从旧设备能卖多少钱、资金要闲置多久来回答。"},{"person":"John Schulman","org":"Thinking Machines","role":"首席科学家、OpenAI 联合创始人","roleSource":"https://www.dwarkesh.com/p/john-beren-charlie","published":"2026-09-11","format":"访谈","channel":"Dwarkesh Podcast","topic":"模型研究","angle":"技术进展","unit":"分钟","length":97,"title":"AI 会写更多代码，为什么研发未必快百倍？","summary":"Schulman 认为，AI 写代码快很多，整个研发过程也可能只快一点。最难交出去的环节是判断该做什么、结果是否可靠，以及助手到底怎样才算帮到了用户。","question":"把技术工作交给 AI 之后，人还需要做哪些决定？","points":["新模型刚发布时，擅长的任务往往最先引人注意。用上一个月，判断失误和自查漏洞才陆续显现。舒尔曼说，即使写代码的速度远超人类，项目进度也可能卡在查错上。","训练题有两种不同的难度。一道谜题可以非常难，却很容易判断答对没有。真实用户的请求常常相反。舒尔曼猜测，这解释了为什么一些模型考试分数接近，实际体验却差很远。","他把训练助手拆成两件事。先要决定什么叫帮上了忙，再让模型朝这个目标改进。即便未来 AI 能接下全部技术工作，人仍得逐个场景讨论，希望助手采取什么行动。"],"takeaway":"评估 AI 功能时，拿一批真实用户请求从头跑到尾，把澄清、返工和复核时间一起算进去。若团队争论最久的是怎样才算做对，优先补齐验收样例，换更快的模型帮助有限。","note":"依据节目逐字稿，仅摘述舒尔曼的发言。另两位嘉宾是 Beren Millidge 和 Charlie O’Neill。关于研发速度的判断属于个人观点。","url":"https://www.dwarkesh.com/p/john-beren-charlie","links":[{"label":"完整视频","url":"https://youtu.be/PrSf7IOYu-I"}],"labels":["效率被最慢的环节限制","真需求比标准答案难判分","人最后保留的是定义目标的权力"],"verdict":"摘要足够","reading":"关心团队提效，读摘要和下方例子就够。想知道研究人员对 AI 能否自己迭代有哪些分歧，再读三人对谈。"}]}
+{
+  "checked": 1797638602556,
+  "highlight": "https://www.youtube.com/watch?v=GJPP6OCKa4U",
+  "items": [
+    {
+      "person": "Dario Amodei",
+      "org": "Anthropic",
+      "role": "联合创始人兼 CEO",
+      "roleSource": "https://www.anthropic.com/company/leadership",
+      "published": "2026-12-17",
+      "format": "访谈",
+      "channel": "Cleo Abram · HUGE* Conversations",
+      "topic": "模型研究",
+      "angle": "技术进展",
+      "unit": "分钟",
+      "length": 60,
+      "title": "AI 一天提出上万条生物猜想，谁来验证？",
+      "summary": "Amodei 披露，Claude 代理从公开基因组中生成数万条候选发现，筛出数百条交给实验室验证；Anthropic 称已有四条获初步支持，但尚不能算经同行评审的科学发现。",
+      "question": "当提出科学假设变得很便宜，真正限制发现速度的环节会变成什么？",
+      "points": [
+        "团队让数千个 Claude 代理分工读取公开基因组和蛋白质数据。有的寻找异常序列，有的查文献、复现分析和挑错，最后再由公司科学家决定哪些线索值得整理成可检验的猜想。",
+        "公开案例包括可能以八个碱基为一组读取的遗传密码、鲨鱼此前遗漏的嗅觉受体，以及潜在的天然基因编辑器。官方技术报告称四条猜想已有初步实验支持，其余仍待验证。",
+        "Amodei 在访谈中称，被实际检验的候选里约有 75%–80% 得到支持。这个比例来自公司自述，样本选择和失败案例尚未充分公开，不能直接外推到全部数万条候选。",
+        "Anthropic 提供最高一亿美元资助，让外部实验室做湿实验并公开结果。这说明模型可以把提出假设的成本压低，但设备、样本、实验设计和独立复核仍决定最终发现速度。"
+      ],
+      "takeaway": "做研究型 AI 产品时，可以把流程拆成候选生成、证据检索、反方挑错、人工筛选和线下验证。不要用“生成了多少想法”衡量价值，而要跟踪有多少经独立验证、每条验证花多少钱。",
+      "note": "访谈录于 12 月 10 日、17 日发布。候选数量、75%–80% 支持率和四条初步结果来自 Anthropic；官方明确称其为未经实验确认的 conjectures，尚非同行评审结论。",
+      "url": "https://www.youtube.com/watch?v=GZ5yON9Bhpk",
+      "links": [
+        {
+          "label": "20:55　Genome gazing 方法与案例",
+          "url": "https://www.youtube.com/watch?v=GZ5yON9Bhpk&t=1255s"
+        },
+        {
+          "label": "Anthropic 官方项目说明",
+          "url": "https://www.anthropic.com/conjectures"
+        },
+        {
+          "label": "Claude Conjectures 公开目录",
+          "url": "https://conjectures.claude.com/"
+        },
+        {
+          "label": "官方技术报告",
+          "url": "https://assets.claude.com/2f8597c2309bb90e3d0ff585508583bc4a045f3b.pdf"
+        },
+        {
+          "label": "WIRED 的外部质疑",
+          "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+        }
+      ],
+      "labels": [
+        "代理先负责广撒网",
+        "机器给线索，人要做实验",
+        "通过率是公司口径",
+        "发现变多，验证成为产能"
+      ],
+      "verdict": "建议看原文",
+      "reading": "建议看 20:55–29:49。这里有基因组扫描方法、鲨鱼嗅觉受体等实例，也能听出“候选发现”和“已证实发现”的区别。"
+    },
+    {
+      "person": "Clément Delangue",
+      "org": "Hugging Face",
+      "role": "联合创始人兼 CEO",
+      "roleSource": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition",
+      "published": "2026-12-16",
+      "format": "访谈",
+      "channel": "Big Technology Podcast",
+      "topic": "安全治理",
+      "angle": "行业趋势",
+      "unit": "分钟",
+      "length": 44,
+      "title": "开放模型更便宜，安全责任该由谁承担？",
+      "summary": "Delangue 认为，开放模型能降低定制成本并分散能力，但也承认坏人会获得同样工具。主持人以攻击快、修补慢反驳；双方没有证明开放最终让防守方还是攻击方占优。",
+      "question": "当模型可以下载和改造，开放带来的竞争收益能否覆盖安全代价？",
+      "points": [
+        "Delangue 说，企业可把较小的开放模型部署在内部并针对单项任务定制，减少对少数闭源供应商的依赖。节目提到的使用份额来自 OpenRouter，不能代表整个企业市场。",
+        "他举 Hugging Face 遇到网络攻击的案例，称受限的闭源服务没有满足需求，团队改用本地开放模型协助防御。这个案例说明可控部署有价值，却没有比较同等条件下两类方案的效果。",
+        "主持人指出漏洞公开后约两天就可能被利用，而企业平均修补需要更久。即使攻守双方拥有同样模型，组织响应速度也不同。Delangue 主张加强执法，但没有给出风险的量化对照。",
+        "他称 NVIDIA 收购 Hugging Face 的交易仍在推进，并认为 NVIDIA 支持开放生态，既出于理念也因为更多开发者会购买算力。这种利益关系值得计入判断，不能把开放立场只当公共政策主张。"
+      ],
+      "takeaway": "采购模型时，可以把问题拆成四项：能否本地部署、定制后总成本、出事后谁能撤回或修补、供应商更换难度。开放或封闭都不是答案，关键是把控制权与响应责任写进方案。",
+      "note": "依据 44 分钟完整播客及公开章节整理。Hugging Face 的防御案例、交易进度与开放模型成本优势为受访者陈述；攻击和修补时间由主持人提出，节目未给完整研究口径。",
+      "url": "https://podcasts.apple.com/au/podcast/the-case-for-open-source-ai-with-clem-delangue/id1522960417?i=1000807869123",
+      "links": [
+        {
+          "label": "17:48　开放模型与网络攻击争论",
+          "url": "https://www.audioscrape.com/podcast/big-technology-podcast/episode/the-case-for-open-source-ai-with-clem-delangue-38180"
+        },
+        {
+          "label": "Hugging Face 官方身份说明",
+          "url": "https://huggingface.co/blog/hugging-face-pollen-robotics-acquisition"
+        }
+      ],
+      "labels": [
+        "开放模型把选择权交给客户",
+        "一次防御案例不能证明普遍优势",
+        "攻击与修补并不天然对称",
+        "芯片公司的开放立场也有商业动机"
+      ],
+      "verdict": "选读片段",
+      "reading": "建议听 17:48–33:57。主持人集中追问攻击者与防守者是否对称，以及封闭实验室延迟发布是否真的降低风险，争议最完整。"
+    },
+    {
+      "person": "Mira Murati",
+      "org": "Thinking Machines Lab",
+      "role": "联合创始人兼 CEO",
+      "roleSource": "https://thinkingmachines.ai/news/nvidia-partnership/",
+      "published": "2026-12-16",
+      "format": "访谈",
+      "channel": "WIRED",
+      "topic": "商业趋势",
+      "angle": "商业与产品",
+      "unit": "词",
+      "length": 2304,
+      "title": "开放模型少赚一点，凭什么成为长期生意？",
+      "summary": "Murati 认为，开放权重会牺牲部分短期收入，却能让客户拥有和定制自己的智能。她把自主代理定义为“可委托而非无人管”，但如何靠治理机制兑现长期承诺仍未讲清。",
+      "question": "一家开放模型公司怎样既让客户掌握模型，又建立可持续收入？",
+      "points": [
+        "Murati 担心少数公司训练同一种超级模型，会把相同盲点扩散给所有客户。她主张发布可定制的开放权重，让企业和研究者保留选择权，但也承认模型一旦发布就无法收回。",
+        "她认为自主代理和人机协作并不矛盾。产品不必要求人检查每一步，而应让人决定目标、授权范围和关键判断。她称现在只靠提示框交流，仍不足以承载这种持续委托。",
+        "谈到公司分歧和融资时，她说研究、产品和收入方式必须汇合，让公司因客户取得结果而赚钱。她也把发布开放权重视为放弃部分短期收益，换取长期生态和控制权。",
+        "她用“持续做到说过的事”回答如何建立信任，却没有提出董事会约束、外部审计或不可逆承诺。采访因此给出愿景和取舍，但没有证明公司规模扩大后仍能保持开放。"
+      ],
+      "takeaway": "评估开放模型创业项目时，不只看模型是否免费。还要看客户能否真正迁移权重和数据、定制后由谁维护、收入来自训练工具还是托管服务，以及公司改变政策时客户能否退出。",
+      "note": "WIRED 文字访谈正文约 2304 词，经过编辑。模型能力、开放路线和长期动机为 Murati 自述；Inkling 表现、融资估值与收入数字未在本文中给出独立审计。",
+      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "links": [
+        {
+          "label": "Thinking Machines 的产品与研究路线",
+          "url": "https://thinkingmachines.ai/blog/the-future-worth-building-is-human/"
+        },
+        {
+          "label": "Thinking Machines 与 NVIDIA 合作说明",
+          "url": "https://thinkingmachines.ai/news/nvidia-partnership/"
+        }
+      ],
+      "labels": [
+        "开放是一种分发策略",
+        "自主不等于把人移出流程",
+        "商业模式要奖励客户成功",
+        "信任承诺仍缺制度保证"
+      ],
+      "verdict": "选读片段",
+      "reading": "搜索“autonomy”和“converge our business”。前者解释她怎样设计人机委托，后者最直接地讲产品、研究与赚钱方式如何对齐。"
+    },
+    {
+      "person": "Arthur Mensch",
+      "org": "Mistral AI",
+      "role": "联合创始人兼 CEO",
+      "roleSource": "https://mistral.ai/about/",
+      "published": "2026-12-16",
+      "format": "访谈",
+      "channel": "Norges Bank · In Good Company",
+      "topic": "商业趋势",
+      "angle": "商业与产品",
+      "unit": "分钟",
+      "length": 65,
+      "title": "企业买 AI，不只是买模型，而是在买控制权",
+      "summary": "Mistral CEO Arthur Mensch 把企业采用开放权重模型的动机拆成成本、可迁移性与数据控制；但其 25% 成本优势、2%–3% 算力效率和客户回报均为公司自述，仍需独立验证。",
+      "question": "当模型能力差距缩小时，企业应该为托管便利付费，还是为可迁移、数据控制和业务连续性投入？",
+      "points": [
+        "Mensch 称开放权重模型通常比最前沿闭源模型落后四至六个月，但在大规模部署时可省约 25% 成本，因为没有额外的知识产权利润。两组数字均未提供可复算的客户样本，适合作为采购假设而非结论。",
+        "他把“主权”定义为组织能否在不依赖单一供应商许可的情况下运行和改造模型。单个国家未必需要自研基础模型，但关键行业应能把模型部署到自有或本地算力，并准备切换路径。",
+        "在他的成本拆分中，每美元 token 收入约五美分流向能源与建设，其余价值主要落在研究和软件；这解释了为何只建数据中心不等于掌握 AI 产业，但该比例是受访者口径，不能代表全行业。",
+        "他判断当前 AI 对宏观 GDP 的可测影响仍接近零，瓶颈在组织决策及药物、飞机等实体验证周期；同时举出客户投入 1600 万、获得 5000 万回报的案例，但未披露客户或计算方法。"
+      ],
+      "takeaway": "评估企业 AI 方案时，把“模型分数”之外的控制权做成清单：数据是否离域、能否本地部署、迁移要改多少流程、供应商停服时能否继续，以及每个经验证业务结果的总成本。不要把开放权重、本地机房或欧洲供应商任何一项单独等同于主权。",
+      "note": "节目官方页标注 12 月 16 日发布，视频 1:04:39。成本、算力、客户回报和 GDP 判断均来自 Mensch 自述；时间码用视频字幕交叉核对，未见独立审计材料。",
+      "url": "https://www.youtube.com/watch?v=GJPP6OCKa4U",
+      "links": [
+        {
+          "label": "04:00　开放与闭源模型的能力、成本差距",
+          "url": "https://www.youtube.com/watch?v=GJPP6OCKa4U&t=240s"
+        },
+        {
+          "label": "18:43　国家是否需要自己的模型",
+          "url": "https://www.youtube.com/watch?v=GJPP6OCKa4U&t=1123s"
+        },
+        {
+          "label": "26:00　算力、能源与 GDP 影响",
+          "url": "https://www.youtube.com/watch?v=GJPP6OCKa4U&t=1560s"
+        },
+        {
+          "label": "Norges Bank 官方节目页",
+          "url": "https://www.nbim.no/en/news-and-insights/podcast/2026/arthur-mensch-building-mistral-europes-ai-independence-and-cyber-threats/"
+        },
+        {
+          "label": "公开视频逐字稿",
+          "url": "https://blumify.io/t/youtube/GJPP6OCKa4U/arthur-mensch-who-will-control-europes-ai-podcast-in-good"
+        }
+      ],
+      "labels": [
+        "开放模型的优势要算，不要信",
+        "主权是可退出，不是国别标签",
+        "机房与研发捕获不同价值",
+        "宏观承诺要等真实验证"
+      ],
+      "verdict": "建议看原文",
+      "reading": "建议看 04:00–12:30、18:43–33:30：前段适合做模型采购比较，后段把“主权”拆成模型、基础设施与组织采用三个层次。"
+    },
+    {
+      "person": "王鹤",
+      "org": "银河通用",
+      "role": "创始人兼首席技术官",
+      "roleSource": "https://www.laohu8.com/m/post/640261173973040",
+      "published": "2026-12-15",
+      "format": "访谈",
+      "channel": "甲子光年",
+      "topic": "机器人",
+      "angle": "技术进展",
+      "unit": "字",
+      "length": 4300,
+      "title": "能换个身体跳舞，为什么还不能随时换工种？",
+      "summary": "王鹤认为，机器人换个身体还能跳舞，说明它能更快适应硬件。进入工厂还要过两道关。做完一次要多久？连续干活时，能不能一直保持这个速度和准确度？",
+      "question": "一台会跳舞的机器人，离真正能上流水线还有多远？",
+      "points": [
+        "人倒水时，脑子里有目标，手指还得一边握杯子一边根据重量调节力量。王鹤把这两种能力分开讨论。知道要倒水，不保证杯子不会滑落。",
+        "不同机器人关节和重量不同。团队尝试让机器先动几下，测出真实身体和电脑模拟的差距，再调整已有动作。它能减少重复调试，但只说明已有动作更容易迁移。",
+        "到了工厂，客户关心的是每隔几秒完成一件、连续做多少次不出错。他预计一般任务可以逐步少做专项训练，汽车、电池等高要求场景仍需要单独打磨。"
+      ],
+      "takeaway": "下次看机器人演示，可以找三组对照。同一个动作换台机器能不能做？同一台机器换个任务会不会做？新任务连续做一千次，人工要接手几次？这三项分别影响研发、部署和运营成本。",
+      "note": "12 月 9 日媒体群访，12 月 15 日由甲子光年发布整理稿，篇幅按问答正文估算。有关产品能力与进度为受访者陈述。",
+      "url": "https://www.laohu8.com/m/post/640261173973040",
+      "links": [],
+      "labels": [
+        "知道目标，不等于手能跟上",
+        "能跳同一支舞，靠的是重新校准",
+        "工厂要的是稳定产出"
+      ],
+      "verdict": "选读片段",
+      "reading": "选读第二节「从 1000 台到 10 万台，谁来调机器人？」。想知道谁负责现场实施、服务成本会不会随销量一起上涨，重点看这一节。"
+    },
+    {
+      "person": "Simon Willison",
+      "org": "Django",
+      "role": "联合创建者、独立开发者",
+      "roleSource": "https://simonwillison.net/about/",
+      "published": "2026-12-13",
+      "format": "长文",
+      "channel": "个人博客",
+      "topic": "模型研究",
+      "angle": "技术进展",
+      "unit": "词",
+      "length": 1200,
+      "title": "拆开 30 秒 AI 动画，他找到了一套物理模拟",
+      "summary": "Willison 拆开一支 AI 动画，发现眼泪靠模拟水流生成，硬币则由程序绘制。这说明 AI 能组合多种工具。另一个失败样片也说明，静态效果好并不能保证动作自然。",
+      "question": "AI 交来一段视频，它是直接画出了每一帧，还是造了一套能让画面运动的工具？",
+      "points": [
+        "Willison 没有停在看成片。他请模型把做视频时使用的文件也交出来，发现里面既有几张静态图片，也有一套专门控制动画的程序。",
+        "片中的眼泪用计算水流的方式表现，飘落的纸币和旋转的硬币则按程序设定的位置和角度运动。像拍电影一样，画背景、控制演员动作和做特效可以分给不同工具。",
+        "这种组合也会失败。他在另一个鹦鹉案例里看到，静止的一帧很逼真，播放后脸和身体的动作却接不上。检查文件后才发现，模型只搭出了镜头能看到的一部分。"
+      ],
+      "takeaway": "如果你要用 AI 做可反复修改的产品演示，不妨多验收一步。让它把一段动画从 10 秒改到 15 秒，只改一个元素，再看其余部分能否保留。能否低成本修改，会影响这段素材值多少钱。",
+      "note": "作者展示了自己的项目文件。篇幅为剔除代码块后的正文约数。少数实例不能代表所有视频任务的稳定性。",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "links": [],
+      "labels": [
+        "先看它到底交付了什么",
+        "眼泪和硬币用了两种办法",
+        "第一帧漂亮，播放后却露馅"
+      ],
+      "verdict": "建议看原文",
+      "reading": "原文值得直接看。对比短片和鹦鹉的动态画面，比读文字更容易判断目前哪些效果能直接拿来用。"
+    },
+    {
+      "person": "Dario Amodei",
+      "org": "Anthropic",
+      "role": "联合创始人兼 CEO",
+      "roleSource": "https://www.anthropic.com/company/leadership",
+      "published": "2026-12-13",
+      "format": "访谈",
+      "channel": "CBS · 60 Minutes",
+      "topic": "安全治理",
+      "angle": "行业趋势",
+      "unit": "分钟",
+      "length": 81,
+      "title": "当模型开始设计下一代，谁能看懂整个过程？",
+      "summary": "Amodei 最担心的时间差是，上一代 AI 已经在帮忙造下一代，人还没搞清楚上一代为什么会犯错。他也解释了为什么明知有风险，自己仍希望 AI 加速医学研究。",
+      "question": "研发越来越快，为什么连研发公司自己也可能开始担心？",
+      "points": [
+        "他把训练模型比作养植物。研究人员能决定提供哪些材料、怎样奖励好表现，却很难像看一张施工图那样，指出每种行为是由哪一行规则决定的。",
+        "一代模型能帮助做实验、检查结果、设计下一代。这本来可以节省时间。但如果连续好几代的关键决定都由前一代协助完成，人类可能连早期错误在哪里被放大都不知道。",
+        "他也谈到父亲和疾病，解释自己为什么仍然希望科学研究加速。主持人追问公司能否主动选择放慢脚步，他承认有选择。这让讨论落到了谁有权决定、在什么条件下继续。"
+      ],
+      "takeaway": "看新模型发布时，除了“它又能做什么”，还值得看发布方有没有公开失败案例、谁能独立复查、发现问题后能否暂停使用。这比单独听某个风险概率更容易持续跟踪。",
+      "note": "使用 CBS 的 81 分钟加长版。另附电视版文字稿供快速检索，两版时长不同。多代模型失控是风险推演。",
+      "url": "https://www.youtube.com/watch?v=drOg1MMECHI",
+      "links": [
+        {
+          "label": "CBS 官方加长访谈",
+          "url": "https://www.cbsnews.com/video/extended-interview-anthropic-ceo-dario-amodei/"
+        },
+        {
+          "label": "电视版文字稿",
+          "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/"
+        }
+      ],
+      "labels": [
+        "为什么做出模型的人也很难解释它",
+        "连续几代加速，会累积什么问题",
+        "明知有风险，谁能决定停下来"
+      ],
+      "verdict": "建议看原文",
+      "reading": "想理解创始人如何权衡安全与竞争，值得看加长版。主持人追问公司有没有权力放慢研发，能听出他怎样回应自身责任。"
+    },
+    {
+      "person": "Greg Brockman",
+      "org": "OpenAI",
+      "role": "联合创始人兼总裁",
+      "roleSource": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer/",
+      "published": "2026-12-09",
+      "format": "访谈",
+      "channel": "Fortune",
+      "topic": "安全治理",
+      "angle": "行业趋势",
+      "unit": "分钟",
+      "length": 30,
+      "title": "AI 越来越强，人还能看懂它的决定吗？",
+      "summary": "Greg 认为，AI 助手可以持续替人找漏掉的退款，但只看它给出的推理，已经越来越难判断它做得对不对。用户需要能核对结果、在关键一步叫停的办法。",
+      "question": "AI 能在后台独立做事以后，用户怎么知道它真的按自己的想法办了？",
+      "points": [
+        "助手的价值在持续跟进。他举 Dots 用户的例子，有人从旧邮件中找到了漏掉的退款，也有人发现了报税错误。这些例子的共同点是，用户不需要事先知道自己漏掉了哪一笔钱。",
+        "他主张人必须保留决定权。即使模型按目标办事，一旦能力远超人的理解范围，人也可能很难做出有意义的选择。",
+        "他承认，通过模型展示的推理发现问题，效果正随能力提升而减弱。OpenAI 正在寻找其他监督方法。他没有宣称这个问题已有可靠解法。",
+        "网络防御需要跟上模型的进步。他谈到旧系统积累的安全问题，以及 OpenAI 计划在 2027 年上半年完成的加密升级。",
+        "商业化方面，他披露 ChatGPT 每周约有 12 亿独立用户，广告收入按当时速度年化约 20 亿美元。他认为 2027 年最可能上市，没给出确定日期。"
+      ],
+      "takeaway": "如果你让助手追一笔退款，最有价值的凭据是原始订单、商家回复和到账记录。产品可以先让它自动找线索，涉及付款和对外承诺时由人确认，再把最后的凭证留给用户。",
+      "note": "12 月 8 日旧金山现场对谈，9 日发布视频。案例和经营数字来自受访者自述，年化收入按当时速度推算。章节按 Fortune 视频说明定位。",
+      "url": "https://www.youtube.com/watch?v=HFaKk0fdeX8",
+      "links": [
+        {
+          "label": "07:54　人的决定权",
+          "url": "https://www.youtube.com/watch?v=HFaKk0fdeX8&t=474s"
+        },
+        {
+          "label": "17:15　监督为何变难",
+          "url": "https://www.youtube.com/watch?v=HFaKk0fdeX8&t=1035s"
+        },
+        {
+          "label": "22:15　广告和订阅如何赚钱",
+          "url": "https://www.youtube.com/watch?v=HFaKk0fdeX8&t=1335s"
+        },
+        {
+          "label": "Apple 播客 · 约 30 分钟",
+          "url": "https://podcasts.apple.com/us/podcast/openai-eyes-2027-ipo-with-1-2-billion-weekly-unique/id1836231455?i=1000806572508"
+        },
+        {
+          "label": "主持人回顾与数据口径",
+          "url": "https://www.fortune.com/2026/12/11/reid-hoffman-greg-brockman-openai-ipo-cybersecurity/"
+        },
+        {
+          "label": "Greg 与 Sam 的联署长文",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+        },
+        {
+          "label": "Dots 用户案例",
+          "url": "https://fortune.com/2026/12/08/openai-greg-brockman-meta-muse-free-dots-more-powerful-model-brainstorm-ai/"
+        }
+      ],
+      "labels": [
+        "助手的价值在于主动发现遗漏",
+        "能力上限由谁决定",
+        "推理写得清楚，还能相信吗",
+        "旧系统也要补课",
+        "哪些商业数字已经有了"
+      ],
+      "verdict": "选读片段",
+      "reading": "做助手产品，先看 17:15。他承认只读 AI 写的推理，越来越难发现问题。关心 OpenAI 的收入来源，跳到 22:15–26:02，重点听他怎样看待广告和订阅。"
+    },
+    {
+      "person": "Daniela Amodei",
+      "org": "Anthropic",
+      "role": "联合创始人兼总裁",
+      "roleSource": "https://www.anthropic.com/company/leadership",
+      "published": "2026-12-09",
+      "format": "访谈",
+      "channel": "Nicholas Thompson",
+      "topic": "商业趋势",
+      "angle": "商业与产品",
+      "unit": "分钟",
+      "length": 56,
+      "title": "九成代码由 AI 写，为什么公司还在招工程师？",
+      "summary": "Daniela 称，Claude 写了公司约九成的代码，团队仍在招聘工程师。写代码变快了，理解客户、设计系统和检查结果依然占用人的时间。这个比例不能直接换算成可裁掉的岗位。",
+      "question": "当一个职业最显眼的产出大部分都能交给 AI，这个职位还剩下什么？",
+      "points": [
+        "她举了自己公司的例子。过去工程师需要亲手输入大量代码，现在更多时间用来决定系统该怎么组织、哪些部分不能出错，以及怎样把不同部分接起来。",
+        "她还特别提到检查代码和直接与客户交谈。客户抱怨“太慢”，原因可能是页面真的慢，也可能是流程太绕。判断究竟该解决哪一个问题，仍需要理解现场。",
+        "她说团队仍在招聘工程师。公司可以用同样的人做更多事，也可以缩减某些环节的人力。光知道机器写了多少代码，推不出公司最终需要多少人。"
+      ],
+      "takeaway": "评估一个创业团队能不能更小，可以按任务列出需求判断、制作、验收、售后各用多少时间。即使制作几乎免费，如果验收与返工变多，一个人能服务的客户数仍然有限。",
+      "note": "九成是受访者对本公司的描述，没有统一公开统计口径。客户抱怨速度是帮助理解的举例。",
+      "url": "https://www.youtube.com/watch?v=jqqFdn_EB6E",
+      "links": [
+        {
+          "label": "18:01　工程师的工作怎么变了",
+          "url": "https://www.youtube.com/watch?v=jqqFdn_EB6E&t=1081"
+        },
+        {
+          "label": "完整播客",
+          "url": "https://podcasts.apple.com/ca/podcast/daniela-amodei-on-encryption-fears-jacob-coxons-warning/id1783154139?i=1000806536042"
+        }
+      ],
+      "labels": [
+        "写代码的时间去了哪里",
+        "客户说慢，真正的问题在哪里",
+        "九成代码不等于九成岗位"
+      ],
+      "verdict": "选读片段",
+      "reading": "从 18:01 开始看。她具体拆解工程师留下的工作，适合用来判断一个小团队究竟还缺什么人。"
+    },
+    {
+      "person": "Demis Hassabis",
+      "org": "Google DeepMind",
+      "role": "联合创始人、董事长",
+      "roleSource": "https://blog.google/company-news/inside-google/message-ceo/next-chapter-ai-momentum/",
+      "published": "2026-12-08",
+      "format": "访谈",
+      "channel": "MIT",
+      "topic": "模型研究",
+      "angle": "行业趋势",
+      "unit": "分钟",
+      "length": 48,
+      "title": "当 AI 越来越会解题，科学家还要做什么？",
+      "summary": "Hassabis 认为，AI 能加快求解，但提出一个别人没问过的好问题、判断答案在现实里是否成立，仍是人的优势。独立验证可能成为高校和小团队的机会。",
+      "question": "如果公司花得起更多钱、拥有更强的 AI，大学和小团队还能在哪些地方领先？",
+      "points": [
+        "他把科学工作拆成几个环节。先选问题、提出可能的解释，然后才是找答案、在真实实验里验证。AI 能加快中间环节，前后两头仍有大量判断要做。",
+        "以蛋白质为例，预测出它的形状能给研究人员提供新线索。要变成一种真正有效的药，还得验证它在复杂的现实环境中是否发挥作用。前一项突破不能单独证明后一项成功。",
+        "他担心商业产品推出得太快，社会来不及准备。高校可以独立设计测试，找出已有考试没考到的问题，并研究模型为什么会给出某种答案。"
+      ],
+      "takeaway": "对产品经理最有用的是换一个提问顺序。先决定用户在什么场景里遇到什么损失，再设计一个能验证结果的真实测试。能让 AI 快速交付功能之后，选对问题和判断成败会更重要。",
+      "note": "12 月 3 日 MIT 现场，12 月 8 日上传。依据校方报道与节目章节，大学该如何分工是受访者的建议。",
+      "url": "https://www.youtube.com/watch?v=G7MF3xXwti8",
+      "links": [
+        {
+          "label": "15:21　产品推出的速度",
+          "url": "https://www.youtube.com/watch?v=G7MF3xXwti8&t=921"
+        },
+        {
+          "label": "22:21　大学如何独立检验",
+          "url": "https://www.youtube.com/watch?v=G7MF3xXwti8&t=1341"
+        },
+        {
+          "label": "25:44　从蛋白质到药物",
+          "url": "https://www.youtube.com/watch?v=G7MF3xXwti8&t=1544"
+        },
+        {
+          "label": "MIT 现场报道",
+          "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207"
+        }
+      ],
+      "labels": [
+        "选题比解题更难",
+        "从看懂结构到真正有效",
+        "谁来设计厂商之外的考试"
+      ],
+      "verdict": "选读片段",
+      "reading": "从 22:21 开始，到 25:44 后的药物案例。适合思考模型公司之外的团队还能掌握什么独特能力。"
+    },
+    {
+      "person": "Jack Clark",
+      "org": "Anthropic",
+      "role": "联合创始人、公共利益负责人",
+      "roleSource": "https://www.anthropic.com/company/leadership",
+      "published": "2026-12-07",
+      "format": "长文",
+      "channel": "Import AI",
+      "topic": "智能体",
+      "angle": "商业与产品",
+      "unit": "词",
+      "length": 2100,
+      "title": "一个 AI 自己做产品，能找到真用户吗？",
+      "summary": "一个 AI 根据下载量调整计划，七周内发布了 38 个小模型，累计下载超过 25 万次。Clark 追问它能不能独立维持运营。光看下载量，还不知道收入能否覆盖成本。",
+      "question": "如果你只给 AI 一个目标，允许它反复尝试，它能不能自己找到有人需要的产品？",
+      "points": [
+        "研究者给名叫 Horizon 的 AI 一个空白的模型分享账号、一笔计算资源和明确目标。它要靠发布确实有用的小工具，吸引真实下载。人类决定了目标和资源上限，没有替它选定具体产品。",
+        "它会回来查看下载情况，把更多时间用在受欢迎的模型上。按研究者的统计，七周内发布了 38 个模型，累计下载超过 25 万次，还有外部项目实际采用了其中一些模型。",
+        "Clark 更关心下一步，这套做法能否独立维持运营。实验仍靠人提供算力和外部模型服务。下载量是一种需求信号，却没有告诉我们用户肯付多少钱，收入能不能抵掉成本。"
+      ],
+      "takeaway": "如果让 AI 帮你做一个小产品，先给它一项能观察到的目标和明确预算。看了下载量，再跟踪七天后有没有人回来、有没有人真实付费。三种结果会把下一轮改进引向完全不同的方向。",
+      "note": "原文是 Jack Clark 的署名周刊，以上聚焦其中的 Horizon 研究。数字由他转述实验团队的报告。",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "links": [],
+      "labels": [
+        "人先定目标，AI 自己找产品",
+        "用户反馈怎样改变了它的选择",
+        "有使用量，离自负盈亏还差多远"
+      ],
+      "verdict": "选读片段",
+      "reading": "在原文搜索 Horizon。重点读它每天查看下载数据后如何安排工作，其他几篇研究简报可以先跳过。"
+    },
+    {
+      "person": "闫俊杰",
+      "org": "MiniMax",
+      "role": "联合创始人兼 CEO",
+      "roleSource": "https://www.minimax.io/news/dare-to-dream",
+      "published": "2026-12-07",
+      "format": "演讲",
+      "channel": "MiniMax 伙伴日",
+      "topic": "算力芯片",
+      "angle": "技术进展",
+      "unit": "词",
+      "length": 3000,
+      "title": "同样一批芯片，为什么要花更多时间让 AI 练习？",
+      "summary": "闫俊杰称，M4 的基础训练结束后，团队又花了两个月让 AI 做任务、看反馈、再改进。他们计划把这一步占用的算力从 20% 提至 50%。",
+      "question": "已经用大量资料训练过的 AI，为什么还需要花几个月反复做题？",
+      "points": [
+        "可以把两步想成读教材和做练习。读教材让模型见过广泛的知识。做练习时，模型要自己尝试完成任务，再根据成败调整下一次做法。后一步在演讲里叫强化学习。",
+        "每道题花的时间不同。如果全班都要等最后一位交卷，很多设备就会闲着。团队把耗时任务送去更快的设备，把短任务交给其他设备，减少互相等待。",
+        "他披露，这套练习系统当时约占总算力的 20%，下一版计划提升到 50%。他给 M4 打的 50 分属于内部评价，反映他认为还有改进空间。"
+      ],
+      "takeaway": "比较两款 AI 时，可以用同一组真实任务，算完成一次合格交付要花多少钱、等多久。便宜的模型如果需要重做四次，实际成本可能超过一次就完成的模型。",
+      "note": "按官网公开演讲全文整理，篇幅按英文正文估算。资源比例来自公司披露，50% 是后续计划，不能当成已完成的投入。",
+      "url": "https://www.minimax.io/news/dare-to-dream",
+      "links": [],
+      "labels": [
+        "从读教材到自己做练习",
+        "为什么快设备要先做难题",
+        "下一代准备把资源花在哪"
+      ],
+      "verdict": "摘要足够",
+      "reading": "如果只想知道 MiniMax 下一步押注什么，摘要已经覆盖。原文后半段主要展开设备调度和训练细节，做技术选型时再看。"
+    },
+    {
+      "person": "Elon Musk",
+      "org": "Tesla",
+      "role": "联合创始人兼 CEO",
+      "roleSource": "https://www.tesla.com/elon-musk",
+      "published": "2026-12-06",
+      "format": "访谈",
+      "channel": "The Tim Pool Show",
+      "topic": "机器人",
+      "angle": "商业与产品",
+      "unit": "分钟",
+      "length": 94,
+      "title": "一个人靠租无人车，能开一家车队吗？",
+      "summary": "马斯克设想，一个人租下多辆无人车，把接单和行驶交给 AI，就能从司机变成车队经营者。他解释了怎么省下购车款，却没算车辆闲置和人工接管后还能赚多少。",
+      "question": "如果 AI 和机器人能把活都干了，普通人靠什么参与一门生意？",
+      "points": [
+        "他用网约车司机举例。今天一个人开一辆车，收入与他能开多少小时直接相关。假如汽车能自己接单、行驶，一个人就可能管理很多辆车，把精力用在安排车辆和服务客户上。",
+        "主持人紧接着问，普通人哪有钱先买一支车队？马斯克的回答是租。收入高于租赁成本时，不必先承担全部购车款。这个回答解决了一部分启动资金问题，车辆闲置的风险仍在。",
+        "他进一步设想，软件助手处理办公室的工作，机器人承接现实中的劳动。如果两者持续变便宜，许多商品和服务的成本会下降。他对未来五到十年很乐观，但没有解释新增收益最终如何分配。"
+      ],
+      "takeaway": "拿一辆车算一笔账。每天实际收款，扣掉租金、充电、维修、保险和空驶成本，还剩多少？再看一个人能处理几辆车的异常。把车换成 AI 员工，同样要算每个付费订单需要多少人工返工。",
+      "note": "这是马斯克的创业设想和时间判断。访谈没有提供真实车队利润表，也没有证明任何人都能靠租车盈利。时间点按公开视频标注。",
+      "url": "https://www.youtube.com/watch?v=JtqP8AufO64",
+      "links": [
+        {
+          "label": "46:04　个人怎样经营车队",
+          "url": "https://www.youtube.com/watch?v=JtqP8AufO64&t=2764"
+        },
+        {
+          "label": "47:01　没有购车资金怎么办",
+          "url": "https://www.youtube.com/watch?v=JtqP8AufO64&t=2821"
+        },
+        {
+          "label": "1:20:20　自动化与生活成本",
+          "url": "https://www.youtube.com/watch?v=JtqP8AufO64&t=4820"
+        },
+        {
+          "label": "公开文字转录",
+          "url": "https://singjupost.com/elon-musk-interview-with-tim-pool-on-ai-singularity-transcript/"
+        }
+      ],
+      "labels": [
+        "收入不再只靠自己的工时",
+        "用租金换掉前期购车款",
+        "谁能分到自动化的收益"
+      ],
+      "verdict": "选读片段",
+      "reading": "看 46:04–47:13。主持人追问普通人哪来的本金，马斯克提出租车。只用这一分钟，就能看清他的商业设想依赖什么条件。"
+    },
+    {
+      "person": "Sam Altman",
+      "org": "OpenAI",
+      "role": "联合创始人兼 CEO",
+      "roleSource": "https://a16z.com/podcast/openai-ceo-on-where-ai-takes-us-next/",
+      "published": "2026-12-06",
+      "format": "访谈",
+      "channel": "a16z",
+      "topic": "智能体",
+      "angle": "行业趋势",
+      "unit": "分钟",
+      "length": 46,
+      "title": "一万个 AI 同时试方案，人类能跟上吗？",
+      "summary": "Altman 设想让大量 AI 同时试不同路线，一旦发现更好的方案就集中力量推进。决定研发能快多少的关键，可能转到人能否迅速判断哪个答案值得采用。",
+      "question": "当生成方案变得很便宜，真正限制产品进步的会是什么？",
+      "points": [
+        "他想象把一项研究交给很多 AI，每个都走不同路线。一旦发现某条路线更有希望，其他 AI 可以放弃自己的方案，集中力量继续推进，少了人争取署名或维护原有投入的顾虑。",
+        "这种方式成立有两个隐含条件。要能判断哪条路线更好，还得能把不同 AI 找到的东西拼在一起。遇到无法快速验证的研究，开更多工作也会产生更多待判断的结果。",
+        "他认为机器探索和社会适应之间会出现时间差。发明可以接连出现，但要把发明用到企业里，还得有人改变流程、分配责任并承担出错的代价。"
+      ],
+      "takeaway": "如果试做十个版本只要一下午，最好先写清选哪个版本的依据。例如用同一批用户看他们能否完成第一次操作，再看一周后愿不愿回来。没定标准之前，多十份方案只会增加决策时间。",
+      "note": "依据 a16z 节目导读及公开访谈。大规模并行研究是受访者的设想，验证条件是对该设想的分析。",
+      "url": "https://www.youtube.com/watch?v=oXqDllZfe5g",
+      "links": [
+        {
+          "label": "05:13　人与模型的能力差距",
+          "url": "https://www.youtube.com/watch?v=oXqDllZfe5g&t=313"
+        },
+        {
+          "label": "32:02　让大量 AI 一起找答案",
+          "url": "https://www.youtube.com/watch?v=oXqDllZfe5g&t=1922"
+        },
+        {
+          "label": "a16z 原节目",
+          "url": "https://a16z.com/podcast/openai-ceo-on-where-ai-takes-us-next/"
+        }
+      ],
+      "labels": [
+        "一万个助手怎样分工",
+        "同时尝试的代价是更多待验证结果",
+        "机器加速，组织跟得上吗"
+      ],
+      "verdict": "选读片段",
+      "reading": "从 32:02 看他如何设想多个 AI 协作。若想找现成的团队配置方法，这一段仍是推演。"
+    },
+    {
+      "person": "Fei-Fei Li",
+      "org": "World Labs",
+      "role": "联合创始人、斯坦福大学教授",
+      "roleSource": "https://www.youtube.com/watch?v=S76poWRwgtE",
+      "published": "2026-12-01",
+      "format": "访谈",
+      "channel": "The Builders with Walter Isaacson",
+      "topic": "机器人",
+      "angle": "技术进展",
+      "unit": "分钟",
+      "length": 38,
+      "title": "李飞飞谈空间智能，机器看懂照片后还缺什么？",
+      "summary": "李飞飞认为，机器既要认出物体，也要预判行动会怎样改变环境。拿家装举例，挪完沙发，门还能不能开？在三维环境中提前试一遍，才看得出设计能否落地。",
+      "question": "机器已经能描述眼前的场景，为什么还需要理解三维空间？",
+      "points": [
+        "回顾 ImageNet，李飞飞举了收集不同环境下德国牧羊犬照片的例子。光抓到一大堆图片还不够，还得有人确认照片里到底是什么。她和学生选择先解决训练样本少、质量难保证的问题。",
+        "她用动物怎样移动来解释视觉的作用。动物靠观察决定下一步往哪走，移动之后又会看到不同的环境。让机器给一张静止照片贴上正确标签，只覆盖了这个过程里很小的一部分。",
+        "她希望世界模型能生成可以走进去、换角度观察和操作的三维环境。对机器人来说，这可能提供更多练习机会。能否把虚拟环境里学到的动作带到真实世界，仍需要实地检验。"
+      ],
+      "takeaway": "以家居设计为例，先让用户试着换个角度、把沙发挪到门边，再看房间格局是否保持一致、门还能否打开。这比单看第一张效果图好不好看，更能判断工具能不能帮人做决定。",
+      "note": "节目于 2026 年 3 月 10 日录制，12 月 1 日发布。依据官方节目说明和公开访谈整理，反映录制时的观点，未据此推断产品最新进展。",
+      "url": "https://www.youtube.com/watch?v=S76poWRwgtE",
+      "links": [
+        {
+          "label": "中文访谈整理",
+          "url": "https://x10news.com/articles/feifei-li-isaacson-builders-spatial-intelligence-2026-12"
+        }
+      ],
+      "labels": [
+        "先教机器认出画面",
+        "看清场景是为了下一步行动",
+        "能否在虚拟世界里学会现实动作"
+      ],
+      "verdict": "摘要足够",
+      "reading": "理解空间智能的基本用途，摘要已经够用。原访谈有更多创业经历和研究故事，内容录于 3 月，不适合判断最新产品进度。"
+    },
+    {
+      "person": "Dario Amodei",
+      "org": "Anthropic",
+      "role": "联合创始人兼 CEO",
+      "roleSource": "https://www.anthropic.com/company/leadership",
+      "published": "2026-11-30",
+      "format": "长文",
+      "channel": "个人网站",
+      "topic": "安全治理",
+      "angle": "行业趋势",
+      "unit": "词",
+      "length": 4700,
+      "title": "新模型练好之后，为什么要等 14 天？",
+      "summary": "Amodei 提议，训练好更强的模型后，先等 14 天再让它参与提升下一代能力的工作。用户还没接触新产品，研发团队内部就可能已经开始下一轮加速。",
+      "question": "外界还没用上新模型时，为什么公司内部使用它也需要约束？",
+      "points": [
+        "一家 AI 公司最早能用上新模型的往往是自己的研究团队。如果它能直接加快下一轮研发，能力变化就可能在外部看到产品之前发生。只在公开上线时检查，容易错过更早的决定。",
+        "他的文章提议让独立评估者接触内部研发过程，并披露公司计划试行的 14 天等待期。范围限定在用新模型继续提升前沿能力，完成必要检查后，仍可让它帮助研究安全问题。",
+        "文中还提到，下一轮大规模训练被推迟至少六周，为改进安全工作争取时间。这个具体项目的延迟和上面的通用等待期是两项不同决定。"
+      ],
+      "takeaway": "对一个自动办事的产品，也可以分阶段放权。先让它提出建议并记录人工修改，待关键错误降到可接受范围，再让它自动执行可撤销的小任务。重点是等待期里要检查什么，以及谁能叫停。",
+      "note": "这是作者的政策主张与公司自述。14 天属于试验性安排，文中没有证明这个时间长度足以解决所有风险。",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "links": [],
+      "labels": [
+        "为什么公开发布前就要检查",
+        "14 天内具体暂停什么",
+        "另一次延期是怎么回事"
+      ],
+      "verdict": "摘要足够",
+      "reading": "想了解主张，读到这里即可。需要设计公司内部审批规则时，再看文末等待期适用的工作范围和例外。"
+    },
+    {
+      "person": "Aravind Srinivas",
+      "org": "Perplexity",
+      "role": "联合创始人兼 CEO",
+      "roleSource": "https://www.youtube.com/watch?v=9LLpcxC_-tw",
+      "published": "2026-11-21",
+      "format": "访谈",
+      "channel": "iConnections · TomorrowX Summit",
+      "topic": "商业趋势",
+      "angle": "商业与产品",
+      "unit": "分钟",
+      "length": 35,
+      "title": "同样的 AI 模型，Perplexity 凭什么向企业多收费？",
+      "summary": "Srinivas 想让企业换模型时，原有的对话、资料和自动化任务都能保留。省下重新配置的麻烦，是他敢给同款模型加价的理由。客户是否接受，访谈没有给出签约数据。",
+      "question": "企业愿意为模型之外的哪些服务付钱？",
+      "points": [
+        "Srinivas 讲到，研究机构 SemiAnalysis 的员工想留在 Slack 里，把任务像发消息一样交给 AI。结果回到同一段对话，哪里不满意就接着改，省去在聊天窗口和另一个应用之间来回切换。",
+        "他把金融、法律、企业战略与发展列为需求最强的三个方向。他想先拿下大企业里的一个团队，再逐步推广。销售人员从年初的 5 人增至约 20 至 30 人，但百万美元级合同仍要逐家通过安全审查。",
+        "他的设想是，客户在 Perplexity 内更换底层模型，过去的对话、公司资料和已设置的自动化任务都能保留。这样，哪怕模型厂商自己的应用给了折扣，企业也有理由按更高的单价向 Perplexity 付费。"
+      ],
+      "takeaway": "如果你做的 AI 产品也能切换模型，可以请用户把一个常用任务搬到另一款工具，记下要重设哪些规则、花多少时间。再用这个具体成本，测试用户愿意为省下的工作付多少钱。",
+      "note": "依据主办方视频信息和公开逐字稿。客户案例及销售人数为 CEO 自述。加价是他描述的商业策略，访谈没有披露具体加价幅度、客户接受率或利润率。",
+      "url": "https://www.youtube.com/watch?v=9LLpcxC_-tw",
+      "links": [
+        {
+          "label": "26:52　同款模型差在哪里",
+          "url": "https://www.youtube.com/watch?v=9LLpcxC_-tw&t=1612s"
+        },
+        {
+          "label": "29:59　怎样争取大客户",
+          "url": "https://www.youtube.com/watch?v=9LLpcxC_-tw&t=1799s"
+        },
+        {
+          "label": "英文逐字稿",
+          "url": "https://ceointerviews.ai/interview/3390655/"
+        }
+      ],
+      "labels": [
+        "客户习惯在哪儿工作",
+        "从一个团队做到全公司",
+        "换模型时保留什么"
+      ],
+      "verdict": "选读片段",
+      "reading": "看 26:52–32:02。主持人追问同款模型的体验差异，Srinivas 从客户在办公软件里怎么用，一直讲到自己的定价思路。"
+    },
+    {
+      "person": "Satya Nadella",
+      "org": "Microsoft",
+      "role": "董事长兼 CEO",
+      "roleSource": "https://www.youtube.com/watch?v=MsZmV9wzEZ8",
+      "published": "2026-11-19",
+      "format": "访谈",
+      "channel": "纽约时报 DealBook Summit",
+      "topic": "智能体",
+      "angle": "商业与产品",
+      "unit": "分钟",
+      "length": 31,
+      "title": "AI 替人下单，平台和助手谁该付谁钱？",
+      "summary": "当 AI 替用户比价并下单，电商平台还能靠用户浏览商品时看到的广告赚钱吗？微软 CEO 纳德拉认为，掌握订单去向的助手会有新的议价权。平台可能要更多地靠点击或成交收费。",
+      "question": "当顾客不再逛商城，平台还能向商家卖什么？",
+      "points": [
+        "主持人用亚马逊和旅行网站举例。大平台可能觉得自己的商品无人能替代，要求助手付费才能进来。另一家网站却可能愿意给助手付钱，因为它带来了一位准备下单的顾客。",
+        "纳德拉把这次变化比作当年用户从门户网站转向搜索引擎。掌握入口的人一变，收钱方式也会变。如果亚马逊拒绝接待助手，愿意接单的竞争对手就可能拿走生意。",
+        "纳德拉还提到微软财务部门与纽约梅隆银行尝试让双方的智能体处理交易。他对细节有所保留，重点放在另外两个问题上。交易对方是否认可这种委托，出了错由谁担责？"
+      ],
+      "takeaway": "如果你做购物助手，先选一类商品，和商家试谈按有效订单付费。要验证商家是否愿意续费，得扣掉退货和纠纷成本，再查这些订单里有多少是助手真正带来的新生意。",
+      "note": "视频为 11 月 19 日纽约时报活动频道发布的 31 分钟版。主持人的收费例子是假设，纳德拉谈的是商业模式可能的变化，未披露实际分成协议。",
+      "url": "https://www.youtube.com/watch?v=MsZmV9wzEZ8",
+      "links": [
+        {
+          "label": "带时间标记的英文逐字稿",
+          "url": "https://singjupost.com/transcript-satya-nadella-on-new-algorithm-dealbook-summit-2026/"
+        },
+        {
+          "label": "官方播客版",
+          "url": "https://podcasts.apple.com/us/podcast/satya-nadella-on-the-new-algorithm/id1718472373?i=1000803773479"
+        }
+      ],
+      "labels": [
+        "同一笔订单可能有两种付费方向",
+        "能把订单交给别人，才有议价权",
+        "谁替客户作主，谁为错误负责"
+      ],
+      "verdict": "选读片段",
+      "reading": "看逐字稿中讨论 AI 助手与商业未来的一节（24:40–27:21），主持人追问谁给谁付钱，纳德拉说明了平台拒绝合作可能失去什么。"
+    },
+    {
+      "person": "Lisa Su",
+      "org": "AMD",
+      "role": "董事长兼 CEO",
+      "roleSource": "https://www.amd.com/en/corporate/leadership/lisa-su.html",
+      "published": "2026-11-18",
+      "format": "访谈",
+      "channel": "TomorrowX",
+      "topic": "算力芯片",
+      "angle": "商业与产品",
+      "unit": "分钟",
+      "length": 24,
+      "title": "芯片要提前几年准备，怎么判断今天该投多少？",
+      "summary": "苏姿丰认为，芯片产能要按三到五年提前准备，等客户订单明确就晚了。她还举例说明，AI 正让客户更容易试用另一家芯片，但从试用到大规模替换还有距离。",
+      "question": "如果谁也说不准几年后 AI 要用多少芯片，公司为什么今天就得做决定？",
+      "points": [
+        "从设计一颗芯片，到拿到足够的产能，再到客户真正能用，周期很长。等需求完全确定再开始，可能来不及供货。提前押得太多，设备和产能又可能闲置。",
+        "她认为不同任务需要不同的硬件组合。像给一家餐厅买厨房设备，切菜、烘焙和高峰期集中出餐要看不同指标。一个排行榜很难替所有客户回答哪种配置最划算。",
+        "她说有工程师借助 Claude，用一个周末就让一个模型在 AMD 硬件上跑了起来。这个例子说明试用替代方案的门槛可能下降，距离稳定服务大量用户仍有一步。"
+      ],
+      "takeaway": "看一家企业说已换用新芯片时，先分清成功演示、小规模试用和长期批量使用。真正影响商业价值的是跑同一批任务时的总成本、出错率，以及出问题后谁能修好。",
+      "note": "基于公开访谈章节和转录。周末迁移是厂商举的个例，无法代表所有客户的迁移难度或长期成本。",
+      "url": "https://www.youtube.com/watch?v=MtFNcfB4JEU",
+      "links": [
+        {
+          "label": "05:39　投入要往前看几年",
+          "url": "https://www.youtube.com/watch?v=MtFNcfB4JEU&t=339"
+        },
+        {
+          "label": "14:20　一个周末完成迁移尝试",
+          "url": "https://www.youtube.com/watch?v=MtFNcfB4JEU&t=860"
+        },
+        {
+          "label": "16:28　不同任务怎样选芯片",
+          "url": "https://www.youtube.com/watch?v=MtFNcfB4JEU&t=988"
+        }
+      ],
+      "labels": [
+        "订单和建设周期错位",
+        "不同任务不能只看一个排名",
+        "一个周末跑通，离长期替换还多远"
+      ],
+      "verdict": "选读片段",
+      "reading": "做竞争分析先看 14:20 的迁移案例，再看 16:28 的选型讨论。关键是分清试用门槛和真正的替换成本。"
+    },
+    {
+      "person": "林达华",
+      "org": "商汤科技",
+      "role": "联合创始人兼首席科学家",
+      "roleSource": "https://www.xiaoyuzhoufm.com/episode/6afb4152a4a79edf137a54ad",
+      "published": "2026-11-17",
+      "format": "访谈",
+      "channel": "漫谈",
+      "topic": "模型研究",
+      "angle": "技术进展",
+      "unit": "分钟",
+      "length": 154,
+      "title": "为什么给 AI 更多数据，有时反而答得更差？",
+      "summary": "林达华发现，在部分空间判断任务中，增加训练材料后，准确性反而下降。机器即使能描述眼前物体，也需要从实际动作和反馈中学习空间关系。",
+      "question": "一个 AI 能把物体描述得很清楚，为什么还可能不知道该怎么移动它？",
+      "points": [
+        "节目 32:46 谈到一个反常现象。在部分空间判断任务中，继续加数据，并没有换来更高得分。这提醒人们先搞清楚新增材料补上了哪种能力。",
+        "想象你隔着电话教别人把沙发搬进电梯。知道沙发的名称和尺寸还不够，得看电梯门朝哪边开、哪里能转身、倾斜多少才过得去。这些关系在行动时一直变化。",
+        "他把注意力放到真实任务和练习环境上。机器要能试、能看到结果、能根据失败调整。节目后段还谈到，为非主流研究留一点资源，才有机会找到现有路线忽略的办法。"
+      ],
+      "takeaway": "如果做一款看图给建议的产品，别只加更多标准样本。可以拿同一个物体，改变角度、遮挡和光线，观察它哪一步开始判断错误，再决定需要补哪种信息。",
+      "note": "按原节目章节与部分文字材料整理。搬沙发是解释用的例子，实验观察只适用于部分空间任务。",
+      "url": "https://www.xiaoyuzhoufm.com/episode/6afb4152a4a79edf137a54ad",
+      "links": [],
+      "labels": [
+        "多给资料为什么可能没用",
+        "搬沙发和认出沙发的区别",
+        "让机器从行动中学习"
+      ],
+      "verdict": "选读片段",
+      "reading": "听 32:46–41:35，能理解为什么更多数据未必有用。关心研究下一步要解决什么，可以跳到 2:05:05。"
+    },
+    {
+      "person": "Jensen Huang",
+      "org": "NVIDIA",
+      "role": "创始人兼 CEO",
+      "roleSource": "https://www.youtube.com/watch?v=sH5qyeHSdVs",
+      "published": "2026-10-21",
+      "format": "访谈",
+      "channel": "Yahoo Finance",
+      "topic": "算力芯片",
+      "angle": "行业趋势",
+      "unit": "分钟",
+      "length": 30,
+      "title": "AI 算力供不应求，为什么卖算力的公司还会缺钱？",
+      "summary": "黄仁勋说，设备发货就得有人付款，数据中心却可能几个月后才能向客户收费。他看好两种办法，一是让设备更早开工，二是让银行认可旧设备的转售价值。",
+      "question": "如果新一代芯片很快上市，银行凭什么愿意拿旧设备做抵押？",
+      "points": [
+        "黄仁勋估计，设备到达数据中心后，接线、开机和调试可能还要四到六个月。英伟达想让供应商在出厂前多做一部分组装，缩短客户付钱后等着开工的时间。",
+        "他预计，只要软件持续更新，英伟达的 Blackwell 芯片可能有七八年的使用价值。即使原来的客户换了新设备，其他客户仍可能愿意租用旧设备，这让银行有理由考虑接受它作抵押。",
+        "主持人追问，哪怕客户需求旺盛，借款到期和收入到账的时间错开怎么办？黄仁勋再次强调设备可以转卖。这能解释银行为什么愿意放贷，仍没回答运营商靠什么按期还款。"
+      ],
+      "takeaway": "判断一家算力租赁公司的生意能否持续，先对齐设备付款、客户开始付费和还本付息三个日期，再看如果大客户退租，其他客户愿意出多少钱接手。",
+      "note": "依据 Yahoo Finance 柏林访谈及第三方逐字稿。芯片寿命是黄仁勋的估计。英伟达销售这些设备，节目方在视频简介中称，英伟达为部分融资项目提供转售价值担保。",
+      "url": "https://www.youtube.com/watch?v=sH5qyeHSdVs",
+      "links": [
+        {
+          "label": "融资追问 11:29",
+          "url": "https://www.youtube.com/watch?v=sH5qyeHSdVs&t=689s"
+        },
+        {
+          "label": "08:09　设备能用几年",
+          "url": "https://www.youtube.com/watch?v=sH5qyeHSdVs&t=489s"
+        },
+        {
+          "label": "英文逐字稿",
+          "url": "https://ceointerviews.ai/interview/3104570/"
+        }
+      ],
+      "labels": [
+        "设备到货，收入还得等",
+        "同一批芯片，还能租给谁？",
+        "订单多，钱就能按时到账吗？"
+      ],
+      "verdict": "选读片段",
+      "reading": "看 11:29 至 13:13，主持人追问还款压力，黄仁勋和投资人分别从旧设备能卖多少钱、资金要闲置多久来回答。"
+    },
+    {
+      "person": "John Schulman",
+      "org": "Thinking Machines",
+      "role": "首席科学家、OpenAI 联合创始人",
+      "roleSource": "https://www.dwarkesh.com/p/john-beren-charlie",
+      "published": "2026-09-11",
+      "format": "访谈",
+      "channel": "Dwarkesh Podcast",
+      "topic": "模型研究",
+      "angle": "技术进展",
+      "unit": "分钟",
+      "length": 97,
+      "title": "AI 会写更多代码，为什么研发未必快百倍？",
+      "summary": "Schulman 认为，AI 写代码快很多，整个研发过程也可能只快一点。最难交出去的环节是判断该做什么、结果是否可靠，以及助手到底怎样才算帮到了用户。",
+      "question": "把技术工作交给 AI 之后，人还需要做哪些决定？",
+      "points": [
+        "新模型刚发布时，擅长的任务往往最先引人注意。用上一个月，判断失误和自查漏洞才陆续显现。舒尔曼说，即使写代码的速度远超人类，项目进度也可能卡在查错上。",
+        "训练题有两种不同的难度。一道谜题可以非常难，却很容易判断答对没有。真实用户的请求常常相反。舒尔曼猜测，这解释了为什么一些模型考试分数接近，实际体验却差很远。",
+        "他把训练助手拆成两件事。先要决定什么叫帮上了忙，再让模型朝这个目标改进。即便未来 AI 能接下全部技术工作，人仍得逐个场景讨论，希望助手采取什么行动。"
+      ],
+      "takeaway": "评估 AI 功能时，拿一批真实用户请求从头跑到尾，把澄清、返工和复核时间一起算进去。若团队争论最久的是怎样才算做对，优先补齐验收样例，换更快的模型帮助有限。",
+      "note": "依据节目逐字稿，仅摘述舒尔曼的发言。另两位嘉宾是 Beren Millidge 和 Charlie O’Neill。关于研发速度的判断属于个人观点。",
+      "url": "https://www.dwarkesh.com/p/john-beren-charlie",
+      "links": [
+        {
+          "label": "完整视频",
+          "url": "https://youtu.be/PrSf7IOYu-I"
+        }
+      ],
+      "labels": [
+        "效率被最慢的环节限制",
+        "真需求比标准答案难判分",
+        "人最后保留的是定义目标的权力"
+      ],
+      "verdict": "摘要足够",
+      "reading": "关心团队提效，读摘要和下方例子就够。想知道研究人员对 AI 能否自己迭代有哪些分歧，再读三人对谈。"
+    }
+  ]
+}
